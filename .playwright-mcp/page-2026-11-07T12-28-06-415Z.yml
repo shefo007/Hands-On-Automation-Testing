@@ -1,0 +1,281 @@
+- generic [active] [ref=f40e1]:
+  - banner [ref=f40e2]:
+    - generic [ref=f40e3]:
+      - img "sprite-hamburger" [ref=f40e5] [cursor=pointer]
+      - link [ref=f40e7] [cursor=pointer]:
+        - /url: https://me.mashable.com
+      - navigation:
+        - img "sprite-search-solid" [ref=f40e55]
+  - generic [ref=f40e59]:
+    - heading [level=1] [ref=f40e62]:
+      - text: "Search results:"
+      - emphasis [ref=f40e63]: Apple
+    - generic [ref=f40e64]:
+      - searchbox "Search on Mashable" [ref=f40e65]: Apple
+      - button "Search" [ref=f40e66]
+    - generic [ref=f40e67]:
+      - generic [ref=f40e68]: Did you mean
+      - link "Apple Watch Series 12 (GPS, 42mm)" [ref=f40e69] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-watch-series-12-gps-42mm
+      - link "Apple HomePod mini 2" [ref=f40e70] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-homepod-mini-2
+      - link "Apple HomeView" [ref=f40e71] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-homeview-1
+      - link "Apple AirTag 2" [ref=f40e72] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-airtag-2
+      - link "Apple iPhone Duo" [ref=f40e73] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-iphone-duo
+      - link "An Apple AirTag" [ref=f40e74] [cursor=pointer]:
+        - /url: https://me.mashable.com/an-apple-airtag
+      - link "Apple AirPods 5" [ref=f40e75] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-airpods-5
+      - link "Apple HomeView" [ref=f40e76] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-homeview
+      - link "Apple iPhone 18 Pro" [ref=f40e77] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-iphone-18-pro
+      - link "Apple Watch Ultra 4" [ref=f40e78] [cursor=pointer]:
+        - /url: https://me.mashable.com/apple-watch-ultra-4
+    - list [ref=f40e79]:
+      - listitem [ref=f40e80]:
+        - link "Stories" [ref=f40e81]:
+          - /url: /se/?q=Apple&model=article
+      - listitem [ref=f40e82]:
+        - link "Gallery" [ref=f40e83] [cursor=pointer]:
+          - /url: /se/?q=Apple&model=gallery
+      - listitem [ref=f40e84]:
+        - link "Video" [ref=f40e85] [cursor=pointer]:
+          - /url: /se/?q=Apple&model=video
+    - generic [ref=f40e86]:
+      - article [ref=f40e88]:
+        - link [ref=f40e90] [cursor=pointer]:
+          - /url: https://me.mashable.com/apple-iphone-duo/77457/apple-iphone-duo-review-this-changes-everything
+          - 'img "Apple iPhone Duo review: This changes everything" [ref=f40e91]'
+        - generic [ref=f40e93]:
+          - heading [level=2] [ref=f40e94]:
+            - 'link "Apple iPhone Duo review: This changes everything" [ref=f40e95] [cursor=pointer]':
+              - /url: https://me.mashable.com/apple-iphone-duo/77457/apple-iphone-duo-review-this-changes-everything
+          - paragraph [ref=f40e96]: The most interesting iPhone since the first one.
+          - generic [ref=f40e97]: Stan Schroeder
+          - time [ref=f40e98]: Oct. 21, 2026
+      - article [ref=f40e100]:
+        - link [ref=f40e102] [cursor=pointer]:
+          - /url: https://me.mashable.com/laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+          - 'img "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era" [ref=f40e103]'
+        - generic [ref=f40e105]:
+          - heading [level=2] [ref=f40e106]:
+            - 'link "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era" [ref=f40e107] [cursor=pointer]':
+              - /url: https://me.mashable.com/laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+          - paragraph [ref=f40e108]: Apple's newest machine has the best laptop display in the world.
+          - generic [ref=f40e109]: Timothy Beck Werth
+          - time [ref=f40e110]: Nov. 5, 2026
+      - article [ref=f40e112]:
+        - link [ref=f40e114] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77961/iphone-20-leaks-dispute-all-glass-rumors-dynamic-island-retained-on-2027-flagship
+          - 'img "iPhone 20 leaks dispute all-glass rumors: Dynamic Island retained on 2027 flagship" [ref=f40e115]'
+        - generic [ref=f40e117]:
+          - heading [level=2] [ref=f40e118]:
+            - 'link "iPhone 20 leaks dispute all-glass rumors: Dynamic Island retained on 2027 flagship" [ref=f40e119] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77961/iphone-20-leaks-dispute-all-glass-rumors-dynamic-island-retained-on-2027-flagship
+          - paragraph [ref=f40e120]: Hopes for a completely uninterrupted, all-glass display on Apple’s 20th-anniversary iPhone Pro have been tempered by fresh supply-chain disclosures, which confirm that technical hurdles with under-display optical clarity will force Apple to retain a physical Dynamic Island cutout for the 2027 milestone release.
+          - generic [ref=f40e121]: Keval Shukla
+          - time [ref=f40e122]: Nov. 5, 2026
+      - article [ref=f40e124]:
+        - link [ref=f40e126] [cursor=pointer]:
+          - /url: https://me.mashable.com/apple-homepod-2023/25038/apple-homepod-2023-review-big-sound-for-apple-fans
+          - 'img "Apple HomePod (2023) review: Big sound for Apple fans" [ref=f40e127]'
+        - generic [ref=f40e129]:
+          - heading [level=2] [ref=f40e130]:
+            - 'link "Apple HomePod (2023) review: Big sound for Apple fans" [ref=f40e131] [cursor=pointer]':
+              - /url: https://me.mashable.com/apple-homepod-2023/25038/apple-homepod-2023-review-big-sound-for-apple-fans
+          - paragraph [ref=f40e132]: No big changes, though.
+          - generic [ref=f40e133]: Stan Schroeder
+          - time [ref=f40e134]: Feb. 11, 2023
+      - article [ref=f40e136]:
+        - link [ref=f40e138] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77930/iphone-18-leaks-reveal-120hz-screen-2nm-a20-chip-and-899-starting-price-tag
+          - img "iPhone 18 leaks reveal 120Hz screen, 2nm A20 chip, and $899 starting price tag" [ref=f40e139]
+        - generic [ref=f40e141]:
+          - heading [level=2] [ref=f40e142]:
+            - link "iPhone 18 leaks reveal 120Hz screen, 2nm A20 chip, and $899 starting price tag" [ref=f40e143] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77930/iphone-18-leaks-reveal-120hz-screen-2nm-a20-chip-and-899-starting-price-tag
+          - paragraph [ref=f40e144]: Supply-chain disclosures and insider leaks on Weibo indicate that Apple’s upcoming baseline iPhone 18 will feature an unprecedented $100 price increase, making it the most expensive standard iPhone in history as Apple absorbs the costs of 2nm A20 silicon and 120Hz ProMotion displays.
+          - generic [ref=f40e145]: Keval Shukla
+          - time [ref=f40e146]: Nov. 4, 2026
+      - article [ref=f40e148]:
+        - link [ref=f40e150] [cursor=pointer]:
+          - /url: https://me.mashable.com/laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+          - 'img "M6 MacBook Pro review: A quietly excellent laptop" [ref=f40e151]'
+        - generic [ref=f40e153]:
+          - heading [level=2] [ref=f40e154]:
+            - 'link "M6 MacBook Pro review: A quietly excellent laptop" [ref=f40e155] [cursor=pointer]':
+              - /url: https://me.mashable.com/laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+          - paragraph [ref=f40e156]: Anything you can do I can do better (except gaming).
+          - generic [ref=f40e157]: Timothy Beck Werth
+          - time [ref=f40e158]: Nov. 5, 2026
+      - article [ref=f40e160]:
+        - link [ref=f40e162] [cursor=pointer]:
+          - /url: https://me.mashable.com/apple-watch-ultra-4/76218/apple-watch-ultra-4-review-the-smartwatch-for-the-health-conscious
+          - 'img "Apple Watch Ultra 4 Review: The smartwatch for the health-conscious" [ref=f40e163]'
+        - generic [ref=f40e165]:
+          - heading [level=2] [ref=f40e166]:
+            - 'link "Apple Watch Ultra 4 Review: The smartwatch for the health-conscious" [ref=f40e167] [cursor=pointer]':
+              - /url: https://me.mashable.com/apple-watch-ultra-4/76218/apple-watch-ultra-4-review-the-smartwatch-for-the-health-conscious
+          - paragraph [ref=f40e168]: Apple's new Watch Ultra 4 lays down a good foundation for features that are, mostly, yet to come.
+          - generic [ref=f40e169]: Stan Schroeder
+          - time [ref=f40e170]: Sept. 17, 2026
+      - article [ref=f40e172]:
+        - link [ref=f40e174] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77887/how-to-choose-the-right-apple-watch-best-models-for-fitness-daily-wear-and-budget
+          - 'img "How to choose the right Apple Watch: Best models for fitness, daily wear, and budget" [ref=f40e175]'
+        - generic [ref=f40e177]:
+          - heading [level=2] [ref=f40e178]:
+            - 'link "How to choose the right Apple Watch: Best models for fitness, daily wear, and budget" [ref=f40e179] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77887/how-to-choose-the-right-apple-watch-best-models-for-fitness-daily-wear-and-budget
+          - paragraph [ref=f40e180]: Apple’s smartwatch lineup features three distinct offerings—the titanium Apple Watch Ultra 4, the wide-angle OLED Apple Watch Series 12, and the accessible Apple Watch SE 3—making it essential to evaluate battery endurance, satellite connectivity, and health sensors before deciding which model fits your lifestyle.
+          - generic [ref=f40e181]: Keval Shukla
+          - time [ref=f40e182]: Nov. 3, 2026
+      - article [ref=f40e184]:
+        - link [ref=f40e186] [cursor=pointer]:
+          - /url: https://me.mashable.com/apple-iphone-18-pro-max/76175/apple-iphone-18-pro-max-review-its-whats-on-the-inside-that-counts
+          - 'img "Apple iPhone 18 Pro Max review: It’s what’s on the inside that counts" [ref=f40e187]'
+        - generic [ref=f40e189]:
+          - heading [level=2] [ref=f40e190]:
+            - 'link "Apple iPhone 18 Pro Max review: It’s what’s on the inside that counts" [ref=f40e191] [cursor=pointer]':
+              - /url: https://me.mashable.com/apple-iphone-18-pro-max/76175/apple-iphone-18-pro-max-review-its-whats-on-the-inside-that-counts
+          - paragraph [ref=f40e192]: Looks the same as last year, but packs a larger battery and a better camera.
+          - generic [ref=f40e193]: Stan Schroeder
+          - time [ref=f40e194]: Sept. 16, 2026
+      - article [ref=f40e196]:
+        - link [ref=f40e198] [cursor=pointer]:
+          - /url: https://me.mashable.com/tablets/77896/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match
+          - 'img "I reviewed the new iPad mini: It’s the best Apple tablet, with a price to match" [ref=f40e199]'
+        - generic [ref=f40e201]:
+          - heading [level=2] [ref=f40e202]:
+            - 'link "I reviewed the new iPad mini: It’s the best Apple tablet, with a price to match" [ref=f40e203] [cursor=pointer]':
+              - /url: https://me.mashable.com/tablets/77896/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match
+          - paragraph [ref=f40e204]: The iPad Mini finally gets an upgrade, and it's a big one.
+          - generic [ref=f40e205]: Timothy Beck Werth
+          - time [ref=f40e206]: Nov. 3, 2026
+      - article [ref=f40e208]:
+        - link [ref=f40e210] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77979/touchscreen-mac-vs-traditional-laptop-why-apples-newest-pro-notebook-is-not-for-everyone
+          - 'img "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone" [ref=f40e211]'
+        - generic [ref=f40e213]:
+          - heading [level=2] [ref=f40e214]:
+            - 'link "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone" [ref=f40e215] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77979/touchscreen-mac-vs-traditional-laptop-why-apples-newest-pro-notebook-is-not-for-everyone
+          - paragraph [ref=f40e216]: Apple’s introduction of the PROLED XDR touchscreen on the redesigned M5 Pro and M5 Max MacBook Pro shatters over a decade of personal computing dogma, but whether this touch-enabled workstation justifies its premium price depends entirely on your daily creative, development, and mobile workflow.
+          - generic [ref=f40e217]: Keval Shukla
+          - time [ref=f40e218]: Nov. 5, 2026
+      - article [ref=f40e220]:
+        - link [ref=f40e222] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77587/touchscreen-macbook-pro-leak-thinner-unibody-dynamic-island-and-oled-displays
+          - 'img "Touchscreen MacBook Pro leak: Thinner unibody, Dynamic Island, and OLED displays" [ref=f40e223]'
+        - generic [ref=f40e225]:
+          - heading [level=2] [ref=f40e226]:
+            - 'link "Touchscreen MacBook Pro leak: Thinner unibody, Dynamic Island, and OLED displays" [ref=f40e227] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77587/touchscreen-macbook-pro-leak-thinner-unibody-dynamic-island-and-oled-displays
+          - paragraph [ref=f40e228]: Ahead of Apple’s scheduled "Pro and tell" media event on October 28, new reports indicate that Apple’s first-ever touchscreen MacBook Pro will feature an interactive Dynamic Island, tandem OLED displays, and a significantly lighter, thinner unibody enclosure.
+          - generic [ref=f40e229]: Keval Shukla
+          - time [ref=f40e230]: Oct. 26, 2026
+      - article [ref=f40e232]:
+        - link [ref=f40e234] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77295/leaked-ipad-mini-a3632-oled-display-water-resistance-and-launch-expectations
+          - 'img "Leaked iPad mini A3632: OLED display, water resistance, and launch expectations" [ref=f40e235]'
+        - generic [ref=f40e237]:
+          - heading [level=2] [ref=f40e238]:
+            - 'link "Leaked iPad mini A3632: OLED display, water resistance, and launch expectations" [ref=f40e239] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77295/leaked-ipad-mini-a3632-oled-display-water-resistance-and-launch-expectations
+          - paragraph [ref=f40e240]: In an accidental leak on an official French regulatory compliance webpage, Apple has confirmed the existence of an unannounced iPad mini model carrying hardware identifier A3632, validating reports of an upcoming OLED refresh ahead of its late-October debut.
+          - generic [ref=f40e241]: Keval Shukla
+          - time [ref=f40e242]: Oct. 16, 2026
+      - article [ref=f40e244]:
+        - link [ref=f40e246] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77585/iphone-duo-crackgate-explained-dissected-hinge-reveals-root-of-screen-failures
+          - 'img "iPhone Duo ‘Crackgate’ explained: Dissected hinge reveals root of screen failures" [ref=f40e247]'
+        - generic [ref=f40e249]:
+          - heading [level=2] [ref=f40e250]:
+            - 'link "iPhone Duo ‘Crackgate’ explained: Dissected hinge reveals root of screen failures" [ref=f40e251] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77585/iphone-duo-crackgate-explained-dissected-hinge-reveals-root-of-screen-failures
+          - paragraph [ref=f40e252]: Early adopters of Apple’s newly launched iPhone Duo are reporting catastrophic inner screen cracking—dubbed "Crackgate"—while hardware teardowns from iFixit and independent analysts point to a notched hinge component, even as Apple is reportedly already testing under-display Face ID on iPhone Duo 2 prototypes.
+          - generic [ref=f40e253]: Keval Shukla
+          - time [ref=f40e254]: Oct. 26, 2026
+      - article [ref=f40e256]:
+        - link [ref=f40e258] [cursor=pointer]:
+          - /url: https://me.mashable.com/tech/77655/new-14-inch-macbook-pro-m6-uae-price-starts-at-aed-8499-full-release-details
+          - 'img "New 14-inch MacBook Pro M6 UAE price starts at AED 8,499: Full release details" [ref=f40e259]'
+        - generic [ref=f40e261]:
+          - heading [level=2] [ref=f40e262]:
+            - 'link "New 14-inch MacBook Pro M6 UAE price starts at AED 8,499: Full release details" [ref=f40e263] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77655/new-14-inch-macbook-pro-m6-uae-price-starts-at-aed-8499-full-release-details
+          - paragraph [ref=f40e264]: Apple has confirmed official United Arab Emirates retail pricing for the new 14-inch MacBook Pro with M6, starting at Dh8,499 for the 1TB base configuration, with pre-orders live today and customer deliveries arriving Friday, November 6.
+          - generic [ref=f40e265]: Keval Shukla
+          - time [ref=f40e266]: Oct. 28, 2026
+  - contentinfo [ref=f40e269]:
+    - list [ref=f40e275]:
+      - listitem [ref=f40e276]:
+        - link "Video" [ref=f40e277] [cursor=pointer]:
+          - /url: /video/
+      - listitem [ref=f40e278]:
+        - link "Entertainment" [ref=f40e279] [cursor=pointer]:
+          - /url: /entertainment/
+      - listitem [ref=f40e280]:
+        - link "Culture" [ref=f40e281] [cursor=pointer]:
+          - /url: /culture/
+      - listitem [ref=f40e282]:
+        - link "Tech" [ref=f40e283] [cursor=pointer]:
+          - /url: /tech/
+      - listitem [ref=f40e284]:
+        - link "Science" [ref=f40e285] [cursor=pointer]:
+          - /url: /science/
+      - listitem [ref=f40e286]:
+        - link "Social Good" [ref=f40e287] [cursor=pointer]:
+          - /url: /social-good/
+      - listitem [ref=f40e288]:
+        - link "Mobility" [ref=f40e289] [cursor=pointer]:
+          - /url: /mobility/
+      - listitem [ref=f40e290]:
+        - link "Sports" [ref=f40e291] [cursor=pointer]:
+          - /url: sports
+      - listitem [ref=f40e292]:
+        - link "Women of Progress" [ref=f40e293] [cursor=pointer]:
+          - /url: https://me.mashable.com/women-of-progress
+    - list [ref=f40e294]:
+      - listitem [ref=f40e295]:
+        - link "Contact" [ref=f40e296] [cursor=pointer]:
+          - /url: "mailto:mashable@forkmedia.ae "
+      - listitem [ref=f40e297]:
+        - link "Advertise" [ref=f40e298] [cursor=pointer]:
+          - /url: mailto:advertise@forkmedia.ae
+      - listitem [ref=f40e299]:
+        - link "User Agreement" [ref=f40e300] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1107/user-agreement
+      - listitem [ref=f40e301]:
+        - link "Privacy Policy" [ref=f40e302] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1106/privacy-policy
+      - listitem [ref=f40e303]:
+        - link "Cookie Policy" [ref=f40e304] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1108/cookie-policy
+    - list [ref=f40e305]:
+      - listitem [ref=f40e306]:
+        - link [ref=f40e307] [cursor=pointer]:
+          - /url: https://www.facebook.com/mashableme
+      - listitem [ref=f40e310]:
+        - link [ref=f40e311] [cursor=pointer]:
+          - /url: https://x.com/Mashable_ME
+    - generic [ref=f40e314]:
+      - combobox [ref=f40e317]:
+        - option "Change Region" [disabled] [selected]
+        - option "Mashable"
+        - option "Mashable Australia"
+        - option "India"
+        - option "Italy"
+        - option "Middle East"
+        - option "Benelux"
+        - option "Turkey"
+        - option "Southeast Asia"
+        - option "Mashable UK"
+        - option "World.Mashable.com"
+      - link [ref=f40e318] [cursor=pointer]:
+        - /url: https://world.ziffdavis.com
+      - text: ©2005-2026 Mashable ME is operated under licence by Fork Media Group Pvt. Ltd.

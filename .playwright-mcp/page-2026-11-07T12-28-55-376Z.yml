@@ -1,0 +1,553 @@
+- generic [active] [ref=f46e1]:
+  - banner [ref=f46e2]:
+    - generic [ref=f46e3]:
+      - img "sprite-hamburger" [ref=f46e5] [cursor=pointer]
+      - link [ref=f46e7] [cursor=pointer]:
+        - /url: https://me.mashable.com
+      - navigation:
+        - img "sprite-search-solid" [ref=f46e55]
+  - iframe [ref=f46e60]:
+    - generic:
+      - generic [ref=f49e1]:
+        - generic [ref=f49e2]:
+          - generic:
+            - generic [ref=f49e3] [cursor=pointer]
+            - button [ref=f49e8] [cursor=pointer]
+        - link [ref=f49e17] [cursor=pointer]:
+          - /url: https://googleads.g.doubleclick.net/dbm/clk?sa=L&ai=CAUfNfRnvas6qKNnV-LoPns_ycJvkkZKBAej58s7sFPi2-KK-SxABILyapZgBYLOGgICwLqABnseazz7IAQmoAwHIA5sEqgSpAk_Q56Cm_tuOYQsetUZAOvSUSR_cQuliIJoXhaJsKdIfFs_T6HG_BJHtX2zyjD_uXfoUFO-5-2Hf39-UrV8sp37job6u2gIbqz8635hgoHsIuuhu_EgMHo9P08jLC3LXTwyxKhi2WoKwgPiCFWgvQUkRrU22PdtCFdgxzc_o4v4d6Ozl3tFC1aStJt_g4F8FAipdRFxL39kI9STKk5iGrhb3WU68fKCBX2YoXbKtmfkaF9bNwHFcYmvGPQPLiBGzQEbNd_e0PMVr_fYEHt8ncegkyHvU5SCW1xlyCAyTkVKy-8qsZz4xnmHc1-cCE8eeE8jAPEPR3qKkpmcVqX3CYGtSIi0vDDejzbTh8AZOnRHrX5tfs7VJYoM3IIrebyXKsObarGTlanNVh8AEiJGZ7JAF4AQDiAXL1sKKU5AGAaAGTYAHnv_qrhmoB6nrsQKoB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQKoB-fXsQLYBwDSCDMIgGEQARidATIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WJ_40_Xt9ZcDYAGACgOYCwHICwGADAGiDAgqBgoE9vKxAqoNAkVH4g0TCKC91PXt9ZcDFdkqXgEdnqccDuoNEwiSotX17fWXAxXZKl4BHZ6nHA7wDQGIDv___________wGwE8LkqibQEwDYEw3YFAHQFQHKFgIKAPgWAYAXAbIXEBgCKgoxNzA3ODM3OTU5UAaqGBcJAAAAABy1E0ESCjE3MDc4Mzc5NTkYAbIYCRICnWMYTSIBANAZAdgZAQ&ae=1&num=1&cid=CAQS9AEAogo4dQEP3nZWHGkPk70CShCa5SOmfpWsUs-sB92xro3LcBkH23Gh2UNrD2ucYHSzzqZI5mGFajsw0lEzLhPC7-B25uuReI7R93qIr-SdLv4ZEOtI8c9wGRnljLh9u3TAj60eCUvMkdPfETSXMnZSNK71yqBYQYYYivSPh2PrH3FwJu_DmTaJFcoqiHKO2UaaedA_ednqytQy3F_VmyH6cVswYZIS4Byvy3POYh2J4mfPvxY5ZzlY8iIAaF4QHII_pueUqPyV9JF1E8TJ8WKqUnZ3rJxq4Ss0nDH39chIoZNdywYKZZ-bKhagN2VqimhtiEc8GAE&sig=AOD64_2uU6Vj6tkOfcxhMPj14tUmh_uzwQ&dbm_c=AKAmf-BZ-VJN1GfTAJXDWnjbI9Hz67GDTE2Vf2MasTchhvaepl50_YDuolFrVvls9YWGEYInkhWT5FeTPwS2a_sldyN-xpzzw8sI5QO0gdm4Sc-XVWhXjyhs8cTlY3csomeycUd7lBYXz84-uiwAP7ZFxugjgqaSLwEroel4S3JBO4Pl2MfKCyGIraV8M0hjSdWJqz_VxtH-vRBqhtjncHo7CHZAJ5SvEOPPrNaafd4WuFQoIcxn-OgrPu6IgSCBYREhg4_sWTJXlRMfhHD9DxmOXJc5a3VMLPoshwZUICJ_Hrg9NS2He-uWpXw54jKbvQAVvs6KvRns&cry=1&dbm_d=AKAmf-AiF9vmaXVuX8C3oMEX1dDuggP04FKp7igLfVfqj1vuVWDAxMzM2imrJFioO4Vp2KT3TL41hlPpcKdDvMa6GlrXWa5dKpWHJPxFUwYi-6IlMRd9RiDGUDnfVpedAWXxxIGNnb0kgLTUV8tgybqZM-LpsRyZZOp33EkumUS9pO0VhSQPyJDhgC2gXGjnits2mR2JptrNvfiXMge_zL8bEYSplLe_LMwLbbRzf6Top5-934nLFggA6fTSaK_oQ8htnIthweFAn4EEppViHlH9toB1ZFqor-iwFKBMqDNfHuNW0iVRrC-XEA8Rn8KOeq7flODZJb2nBpygfY0FDSUtRKNnnS9bCQQR7gGLrcia0-eXhj4qPTBMEb4au9wj021cjHuqpzyzYXDK9dB8_vdCOJ6yYIUj2jSenZrgB1WiENLG8kCgIEUuzyv2zl8OtqDHEerNrJdWByYK-0YOcPTf6mwo2dUmSixFSNZC4Eig7WdzzhaESNX0ZLjiyMR5mBprERAH4G6o3TAMldMyrTrHuAq2MGj8WeGfAgf9fwPZ6kqlJjjCUVrjTnVRGQkDauaFVaQ8b_pG6fKUuxHQUnPQHAGecAm9_tc52x4WLc0BgMKNlULksRZGm5Tjw8W4_jwS0TAA1xrN98Eh9wH5-tfuGtvG8OnP-N77HO5uRhiclKYLk416c3acFHNP0GUaVqPaatvbaq2quGbRIhxwJ-d7RUmZl63z2Q&adurl=https://servedby.flashtalking.com/click/1/271670;9347880;6096915;210;0/?us_privacy=!!US_PRIVACY!&ft_partnerimpid=ABAjH0iDjM_6-G6QOxhuNbmyA05k&ft_impID=BB4EE3D5-59CD-D05E-5E3B-2B5D5D35AE97&g=6885E00E9A23C5&random=278036.8177003219&ft_width=728&ft_height=90&url=https://www.adobe.com/eg_ar/creativecloud/plans.html?plan=individual&sdid=BWBX2XBB&mv=display&mv2=display
+          - img "Click Here" [ref=f49e18]
+      - iframe
+  - heading "Tech" [level=1] [ref=f46e85]
+  - generic [ref=f46e86]:
+    - generic [ref=f46e87]:
+      - link [ref=f46e88] [cursor=pointer]:
+        - /url: /tech/77585/iphone-duo-crackgate-explained-dissected-hinge-reveals-root-of-screen-failures
+        - 'img "iPhone Duo ‘Crackgate’ explained: Dissected hinge reveals root of screen failures" [ref=f46e90]'
+      - link [ref=f46e93] [cursor=pointer]:
+        - /url: /tech/77585/iphone-duo-crackgate-explained-dissected-hinge-reveals-root-of-screen-failures
+        - heading "Early adopters of Apple’s newly launched iPhone Duo are reporting catastrophic inner screen cracking—dubbed \"Crackgate\"—while hardware teardowns from iFixit and independent analysts point to a notched hinge component, even as Apple is reportedly already testing under-display Face ID on iPhone Duo 2 prototypes." [level=2] [ref=f46e94]
+        - 'heading "iPhone Duo ‘Crackgate’ explained: Dissected hinge reveals root of screen failures" [level=1] [ref=f46e95]'
+    - generic [ref=f46e97]:
+      - link "Games Cyberleek drops more NSFW Lucia videos, threatens to release 'GTA 6' in full" [ref=f46e99] [cursor=pointer]:
+        - /url: /games/77108/cyberleek-drops-more-nsfw-lucia-videos-threatens-to-release-gta-6-in-full
+        - generic [ref=f46e100]: Games
+        - generic [ref=f46e101]: Cyberleek drops more NSFW Lucia videos, threatens to release 'GTA 6' in full
+      - separator [ref=f46e102]
+      - link "Culture Tesla flying car memes take over internet after Elon Musk’s Roadster pulls off instance mid-air flips" [ref=f46e104] [cursor=pointer]:
+        - /url: /culture/77293/tesla-flying-car-memes-take-over-internet-after-elon-musks-roadster-pulls-off-instance-mid-air-flips
+        - generic [ref=f46e105]: Culture
+        - generic [ref=f46e106]: Tesla flying car memes take over internet after Elon Musk’s Roadster pulls off instance mid-air flips
+      - separator [ref=f46e107]
+      - 'link "Tech What to expect in Apple third launch event on October 27: M5 Pro and OLED Macs" [ref=f46e109] [cursor=pointer]':
+        - /url: /tech/77009/what-to-expect-in-apple-third-launch-event-on-october-27-m5-pro-and-oled-macs
+        - generic [ref=f46e110]: Tech
+        - generic [ref=f46e111]: "What to expect in Apple third launch event on October 27: M5 Pro and OLED Macs"
+  - generic [ref=f46e113]:
+    - generic [ref=f46e114]:
+      - heading "Related categories" [level=3] [ref=f46e116]
+      - generic [ref=f46e117]:
+        - link "Nothing Phone 1" [ref=f46e120] [cursor=pointer]:
+          - /url: https://me.mashable.com/nothing
+        - link "Samsung Galaxy S24" [ref=f46e123] [cursor=pointer]:
+          - /url: https://me.mashable.com/samsung-galaxy-s24
+        - link "RedMagic" [ref=f46e126] [cursor=pointer]:
+          - /url: https://me.mashable.com/redmagic
+        - link "TWS" [ref=f46e129] [cursor=pointer]:
+          - /url: https://me.mashable.com/tws
+        - link "amika Blowout Babe Thermal Brush" [ref=f46e132] [cursor=pointer]:
+          - /url: https://me.mashable.com/amika-blowout-babe-thermal-brush
+        - link "Hisense M2 Pro Projector" [ref=f46e135] [cursor=pointer]:
+          - /url: https://me.mashable.com/hisense-m2-pro-projector
+        - link "Anker Laptop Power Bank" [ref=f46e138] [cursor=pointer]:
+          - /url: https://me.mashable.com/anker-laptop-power-bank
+        - link "Shark ChillPill" [ref=f46e141] [cursor=pointer]:
+          - /url: https://me.mashable.com/shark-chillpill
+        - link "SanDisk 1TB Portable SSD" [ref=f46e144] [cursor=pointer]:
+          - /url: https://me.mashable.com/sandisk-1tb-portable-ssd
+        - link "Fitbit Air" [ref=f46e147] [cursor=pointer]:
+          - /url: https://me.mashable.com/fitbit-air
+        - link "Clothing Steamer" [ref=f46e150] [cursor=pointer]:
+          - /url: https://me.mashable.com/clothing-steamer
+        - link "Sony Earbuds" [ref=f46e153] [cursor=pointer]:
+          - /url: https://me.mashable.com/sony-earbuds
+        - link "Dyson Cordless Stick Vacuum" [ref=f46e156] [cursor=pointer]:
+          - /url: https://me.mashable.com/dyson-cordless-stick-vacuum
+        - link "Keurig K-Café Barista Bar" [ref=f46e159] [cursor=pointer]:
+          - /url: https://me.mashable.com/keurig-k-cafe-barista-bar
+        - link "Brooklinen Down Comforter" [ref=f46e162] [cursor=pointer]:
+          - /url: https://me.mashable.com/brooklinen-down-comforter
+    - generic [ref=f46e163]:
+      - heading "Latest" [level=2] [ref=f46e164]
+      - link "More Latest" [ref=f46e165] [cursor=pointer]:
+        - /url: /article
+      - generic [ref=f46e168]:
+        - generic [ref=f46e170]:
+          - link [ref=f46e172] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/78022/meta-brings-conversational-ai-avatars-to-live-video-calls-features-and-rollout-detailed
+            - 'img "Meta brings conversational AI avatars to live video calls: Features and rollout detailed" [ref=f46e173]'
+          - 'link "Meta brings conversational AI avatars to live video calls: Features and rollout detailed" [ref=f46e174] [cursor=pointer]':
+            - /url: https://me.mashable.com/tech/78022/meta-brings-conversational-ai-avatars-to-live-video-calls-features-and-rollout-detailed
+        - generic [ref=f46e176]:
+          - link [ref=f46e178] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/78021/sony-revives-original-1979-walkman-headphones-with-modern-usb-c-connection
+            - img "Sony revives original 1979 Walkman headphones with modern USB-C connection" [ref=f46e179]
+          - link "Sony revives original 1979 Walkman headphones with modern USB-C connection" [ref=f46e180] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/78021/sony-revives-original-1979-walkman-headphones-with-modern-usb-c-connection
+        - generic [ref=f46e182]:
+          - link [ref=f46e184] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/78020/openai-debuts-gpt-6-cyber-ai-tool-designed-to-stop-corporate-cyberattacks
+            - 'img "OpenAI debuts GPT-6 Cyber: AI tool designed to stop corporate cyberattacks" [ref=f46e185]'
+          - 'link "OpenAI debuts GPT-6 Cyber: AI tool designed to stop corporate cyberattacks" [ref=f46e186] [cursor=pointer]':
+            - /url: https://me.mashable.com/tech/78020/openai-debuts-gpt-6-cyber-ai-tool-designed-to-stop-corporate-cyberattacks
+        - generic [ref=f46e188]:
+          - link [ref=f46e190] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/78019/samsung-android-xr-smart-glasses-release-timeline-camera-specs-and-uae-pre-order-date
+            - 'img "Samsung Android XR smart glasses: Release timeline, camera specs, and UAE pre-order date" [ref=f46e191]'
+          - 'link "Samsung Android XR smart glasses: Release timeline, camera specs, and UAE pre-order date" [ref=f46e192] [cursor=pointer]':
+            - /url: https://me.mashable.com/tech/78019/samsung-android-xr-smart-glasses-release-timeline-camera-specs-and-uae-pre-order-date
+        - generic [ref=f46e194]:
+          - link [ref=f46e196] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/78007/best-prompts-for-diwali-2026-wishes-generate-personalised-festive-greetings-on-chatgpt-gemini-and-mo
+            - 'img "Best prompts for Diwali 2026 wishes: Generate personalised festive greetings on ChatGPT, Gemini and more" [ref=f46e197]'
+          - 'link "Best prompts for Diwali 2026 wishes: Generate personalised festive greetings on ChatGPT, Gemini and more" [ref=f46e198] [cursor=pointer]':
+            - /url: https://me.mashable.com/tech/78007/best-prompts-for-diwali-2026-wishes-generate-personalised-festive-greetings-on-chatgpt-gemini-and-mo
+    - generic [ref=f46e199]:
+      - heading "Reviews" [level=2] [ref=f46e200]
+      - link "More Reviews" [ref=f46e201] [cursor=pointer]:
+        - /url: /article/reviews
+      - generic [ref=f46e204]:
+        - generic [ref=f46e206]:
+          - link [ref=f46e208] [cursor=pointer]:
+            - /url: https://me.mashable.com/laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+            - 'img "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era" [ref=f46e209]'
+          - 'link "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era" [ref=f46e210] [cursor=pointer]':
+            - /url: https://me.mashable.com/laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+        - generic [ref=f46e212]:
+          - link [ref=f46e214] [cursor=pointer]:
+            - /url: https://me.mashable.com/laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+            - 'img "M6 MacBook Pro review: A quietly excellent laptop" [ref=f46e215]'
+          - 'link "M6 MacBook Pro review: A quietly excellent laptop" [ref=f46e216] [cursor=pointer]':
+            - /url: https://me.mashable.com/laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+        - generic [ref=f46e218]:
+          - link [ref=f46e220] [cursor=pointer]:
+            - /url: https://me.mashable.com/fitbit-edge/77925/review-i-have-no-complaints-about-the-fitbit-edge-but-i-prefer-the-fitbit-air
+            - 'img "Review: I have no complaints about the Fitbit Edge, but I prefer the Fitbit Air" [ref=f46e221]'
+          - 'link "Review: I have no complaints about the Fitbit Edge, but I prefer the Fitbit Air" [ref=f46e222] [cursor=pointer]':
+            - /url: https://me.mashable.com/fitbit-edge/77925/review-i-have-no-complaints-about-the-fitbit-edge-but-i-prefer-the-fitbit-air
+        - generic [ref=f46e224]:
+          - link [ref=f46e226] [cursor=pointer]:
+            - /url: https://me.mashable.com/tablets/77896/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match
+            - 'img "I reviewed the new iPad mini: It’s the best Apple tablet, with a price to match" [ref=f46e227]'
+          - 'link "I reviewed the new iPad mini: It’s the best Apple tablet, with a price to match" [ref=f46e228] [cursor=pointer]':
+            - /url: https://me.mashable.com/tablets/77896/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match
+        - generic [ref=f46e230]:
+          - link [ref=f46e232] [cursor=pointer]:
+            - /url: https://me.mashable.com/beats-360-1/77835/the-beats-360-are-eye-catching-and-impressively-customizable-but-does-the-listening-experience-match
+            - img "The Beats 360 are eye-catching and impressively customizable, but does the listening experience match up?" [ref=f46e233]
+          - link "The Beats 360 are eye-catching and impressively customizable, but does the listening experience match up?" [ref=f46e234] [cursor=pointer]:
+            - /url: https://me.mashable.com/beats-360-1/77835/the-beats-360-are-eye-catching-and-impressively-customizable-but-does-the-listening-experience-match
+    - generic [ref=f46e236]:
+      - heading "Watch Now" [level=2] [ref=f46e237]
+      - link "More Video" [ref=f46e238] [cursor=pointer]:
+        - /url: /video
+      - generic [ref=f46e241]:
+        - generic [ref=f46e243]:
+          - link [ref=f46e245] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/11716/google-pixel-5-is-more-proof-the-iphone-12-will-eat-everyones-lunch
+          - link "Google Pixel 5 is more proof the iPhone 12 will eat everyone's lunch" [ref=f46e246] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/11716/google-pixel-5-is-more-proof-the-iphone-12-will-eat-everyones-lunch
+        - generic [ref=f46e248]:
+          - link [ref=f46e250] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9527/a-close-up-look-at-four-devices-honor-is-releasing-in-2020
+          - link "A close-up look at four devices HONOR is releasing in 2020" [ref=f46e251] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9527/a-close-up-look-at-four-devices-honor-is-releasing-in-2020
+        - generic [ref=f46e253]:
+          - link [ref=f46e255] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9835/hackers-can-take-over-your-mac-and-iphones-mic-and-camera-through-safari-bugs
+          - link "Hackers can take over your Mac and iPhone's mic and camera through Safari bugs" [ref=f46e256] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9835/hackers-can-take-over-your-mac-and-iphones-mic-and-camera-through-safari-bugs
+        - generic [ref=f46e258]:
+          - link [ref=f46e260] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9202/huawei-owners-use-google-apps-at-your-own-risk
+          - link "Huawei owners use Google apps at your own risk" [ref=f46e261] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9202/huawei-owners-use-google-apps-at-your-own-risk
+        - generic [ref=f46e263]:
+          - link [ref=f46e265] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9529/in-battle-against-coronavirus-autonomous-robots-disinfect-hospital-rooms-with-concentrated-uv-light
+          - link "In battle against coronavirus, autonomous robots disinfect hospital rooms with concentrated UV light" [ref=f46e266] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/9529/in-battle-against-coronavirus-autonomous-robots-disinfect-hospital-rooms-with-concentrated-uv-light
+    - generic [ref=f46e267]:
+      - heading "Roundup" [level=2] [ref=f46e268]
+      - link "More Roundup" [ref=f46e269] [cursor=pointer]:
+        - /url: /article/roundup
+      - generic [ref=f46e272]:
+        - generic [ref=f46e274]:
+          - link [ref=f46e276] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/77738/best-audio-players-for-kids-screen-free-entertainment-for-the-whole-family
+            - 'img "Best audio players for kids: Screen-free entertainment for the whole family" [ref=f46e277]'
+          - 'link "Best audio players for kids: Screen-free entertainment for the whole family" [ref=f46e278] [cursor=pointer]':
+            - /url: https://me.mashable.com/tech/77738/best-audio-players-for-kids-screen-free-entertainment-for-the-whole-family
+        - generic [ref=f46e280]:
+          - link [ref=f46e282] [cursor=pointer]:
+            - /url: https://me.mashable.com/earbuds/77320/the-10-best-cheap-wireless-earbuds-tested-by-audio-experts
+            - img "The 10 best cheap wireless earbuds, tested by audio experts" [ref=f46e283]
+          - link "The 10 best cheap wireless earbuds, tested by audio experts" [ref=f46e284] [cursor=pointer]:
+            - /url: https://me.mashable.com/earbuds/77320/the-10-best-cheap-wireless-earbuds-tested-by-audio-experts
+        - generic [ref=f46e286]:
+          - link [ref=f46e288] [cursor=pointer]:
+            - /url: https://me.mashable.com/mobile/76806/the-11-best-phones-of-2026-tested-by-experts
+            - img "The 11 best phones of 2026, tested by experts" [ref=f46e289]
+          - link "The 11 best phones of 2026, tested by experts" [ref=f46e290] [cursor=pointer]:
+            - /url: https://me.mashable.com/mobile/76806/the-11-best-phones-of-2026-tested-by-experts
+        - generic [ref=f46e292]:
+          - link [ref=f46e294] [cursor=pointer]:
+            - /url: https://me.mashable.com/mobile/76415/the-9-best-smartphones-to-buy-in-2026-tested-by-experts
+            - img "The 9 best smartphones to buy in 2026, tested by experts" [ref=f46e295]
+          - link "The 9 best smartphones to buy in 2026, tested by experts" [ref=f46e296] [cursor=pointer]:
+            - /url: https://me.mashable.com/mobile/76415/the-9-best-smartphones-to-buy-in-2026-tested-by-experts
+        - generic [ref=f46e298]:
+          - link [ref=f46e300] [cursor=pointer]:
+            - /url: https://me.mashable.com/laptops/75732/the-6-best-laptops-for-college-students-at-school-this-fall
+            - img "The 6 best laptops for college students at school this fall" [ref=f46e301]
+          - link "The 6 best laptops for college students at school this fall" [ref=f46e302] [cursor=pointer]:
+            - /url: https://me.mashable.com/laptops/75732/the-6-best-laptops-for-college-students-at-school-this-fall
+    - generic [ref=f46e304]:
+      - heading "Deals" [level=2] [ref=f46e305]
+      - link "More Deals" [ref=f46e306] [cursor=pointer]:
+        - /url: /article/deals
+      - generic [ref=f46e309]:
+        - generic [ref=f46e311]:
+          - link [ref=f46e313] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/59631/i-worked-with-ai-to-invest-in-the-stock-market-heres-how-its-going
+            - img "I worked with AI to invest in the stock market — here’s how it’s going" [ref=f46e314]
+          - link "I worked with AI to invest in the stock market — here’s how it’s going" [ref=f46e315] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/59631/i-worked-with-ai-to-invest-in-the-stock-market-heres-how-its-going
+        - generic [ref=f46e317]:
+          - link [ref=f46e319] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/55921/get-1tb-of-lifetime-cloud-storage-for-120-no-more-monthly-fees
+            - img "Get 1TB of lifetime cloud storage for $120, no more monthly fees" [ref=f46e320]
+          - link "Get 1TB of lifetime cloud storage for $120, no more monthly fees" [ref=f46e321] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/55921/get-1tb-of-lifetime-cloud-storage-for-120-no-more-monthly-fees
+        - generic [ref=f46e323]:
+          - link [ref=f46e325] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/54479/theres-a-cheaper-alternative-to-ankers-maggo-portable-iphone-charger
+            - img "There's a cheaper alternative to Anker's MagGo portable iPhone charger" [ref=f46e326]
+          - link "There's a cheaper alternative to Anker's MagGo portable iPhone charger" [ref=f46e327] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/54479/theres-a-cheaper-alternative-to-ankers-maggo-portable-iphone-charger
+        - generic [ref=f46e329]:
+          - link [ref=f46e331] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/52228/creative-block-1minai-is-the-shortcut-you-deserve
+            - img "Creative block? 1min.AI is the shortcut you deserve." [ref=f46e332]
+          - link "Creative block? 1min.AI is the shortcut you deserve." [ref=f46e333] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/52228/creative-block-1minai-is-the-shortcut-you-deserve
+        - generic [ref=f46e335]:
+          - link [ref=f46e337] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/48348/lifetime-storage-for-a-lifetime-of-memories-2tb-in-your-pocket
+            - img "Lifetime storage for a lifetime of memories — 2TB in your pocket" [ref=f46e338]
+          - link "Lifetime storage for a lifetime of memories — 2TB in your pocket" [ref=f46e339] [cursor=pointer]:
+            - /url: https://me.mashable.com/tech/48348/lifetime-storage-for-a-lifetime-of-memories-2tb-in-your-pocket
+    - main [ref=f46e340]:
+      - generic [ref=f46e341]:
+        - heading "More Tech" [level=3] [ref=f46e342]
+        - list [ref=f46e344]:
+          - listitem [ref=f46e345]:
+            - link "Who is Melanie Perkins? Inside the life and net worth of Canva’s CEO From facing over a hundred rejections across Silicon Valley to building an intuitive design empire serving hundreds of millions worldwide, Canva chief executive Melanie Perkins has emerged as one of the most influential self-made women in global technology, pairing massive personal wealth with an ambitious pledge to give it away. Nov. 6, 2026" [ref=f46e346] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78003/who-is-melanie-perkins-inside-the-life-and-net-worth-of-canvas-ceo
+              - generic [ref=f46e347]:
+                - generic [ref=f46e348]: Who is Melanie Perkins? Inside the life and net worth of Canva’s CEO
+                - generic [ref=f46e349]: From facing over a hundred rejections across Silicon Valley to building an intuitive design empire serving hundreds of millions worldwide, Canva chief executive Melanie Perkins has emerged as one of the most influential self-made women in global technology, pairing massive personal wealth with an ambitious pledge to give it away.
+                - time [ref=f46e350]: Nov. 6, 2026
+          - listitem [ref=f46e351]:
+            - link "Blood banks and grocery stores across Europe hit by cyberattacks Possible cyberattacks on U.S. military bases are currently under investigation as well. Nov. 6, 2026" [ref=f46e352] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78011/blood-banks-and-grocery-stores-across-europe-hit-by-cyberattacks
+              - generic [ref=f46e353]:
+                - generic [ref=f46e354]: Blood banks and grocery stores across Europe hit by cyberattacks
+                - generic [ref=f46e355]: Possible cyberattacks on U.S. military bases are currently under investigation as well.
+                - time [ref=f46e356]: Nov. 6, 2026
+          - listitem [ref=f46e357]:
+            - link "Google, Meta, TikTok sue over social media law The three companies sued to stop a California youth online safety law from going into effect. Nov. 6, 2026" [ref=f46e358] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech-industry/78012/google-meta-tiktok-sue-over-social-media-law
+              - generic [ref=f46e359]:
+                - generic [ref=f46e360]: Google, Meta, TikTok sue over social media law
+                - generic [ref=f46e361]: The three companies sued to stop a California youth online safety law from going into effect.
+                - time [ref=f46e362]: Nov. 6, 2026
+          - listitem [ref=f46e363]:
+            - link "Meta's AI agent Muse adds voice support, expressive avatars It talks! Nov. 6, 2026" [ref=f46e364] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78013/metas-ai-agent-muse-adds-voice-support-expressive-avatars
+              - generic [ref=f46e365]:
+                - generic [ref=f46e366]: Meta's AI agent Muse adds voice support, expressive avatars
+                - generic [ref=f46e367]: It talks!
+                - time [ref=f46e368]: Nov. 6, 2026
+          - listitem [ref=f46e369]:
+            - link "TikTok launches standalone TikTok Shop app (in four markets) TikTok's latest spinoff brings product videos, livestream shopping, and exclusive deals into a dedicated app. Nov. 6, 2026" [ref=f46e370] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78014/tiktok-launches-standalone-tiktok-shop-app-in-four-markets
+              - generic [ref=f46e371]:
+                - generic [ref=f46e372]: TikTok launches standalone TikTok Shop app (in four markets)
+                - generic [ref=f46e373]: TikTok's latest spinoff brings product videos, livestream shopping, and exclusive deals into a dedicated app.
+                - time [ref=f46e374]: Nov. 6, 2026
+          - listitem [ref=f46e375]:
+            - link "Why tech stocks are down today, including Nvidia, SpaceX, AMD, more Wall Street investors are grappling with D.C.'s new power structure and how it will affect Silicon Valley. Nov. 5, 2026" [ref=f46e376] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech-industry/78015/why-tech-stocks-are-down-today-including-nvidia-spacex-amd-more
+              - generic [ref=f46e377]:
+                - generic [ref=f46e378]: Why tech stocks are down today, including Nvidia, SpaceX, AMD, more
+                - generic [ref=f46e379]: Wall Street investors are grappling with D.C.'s new power structure and how it will affect Silicon Valley.
+                - time [ref=f46e380]: Nov. 5, 2026
+          - listitem [ref=f46e381]:
+            - link "A teen used her school Chromebook and Google AI Mode to plan her suicide, lawsuit alleges Google's classroom AI features face intense scrutiny. Nov. 5, 2026" [ref=f46e382] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78016/a-teen-used-her-school-chromebook-and-google-ai-mode-to-plan-her-suicide-lawsuit-alleges
+              - generic [ref=f46e383]:
+                - generic [ref=f46e384]: A teen used her school Chromebook and Google AI Mode to plan her suicide, lawsuit alleges
+                - generic [ref=f46e385]: Google's classroom AI features face intense scrutiny.
+                - time [ref=f46e386]: Nov. 5, 2026
+          - listitem [ref=f46e388]:
+            - 'link "Motorola Signature 27 unveiled: Motorola has a new flagship phone, and it''s a doozy It launches later this month starting at $1,599, and crams in a lot of premium features to try to justify that price. Nov. 5, 2026" [ref=f46e389] [cursor=pointer]':
+              - /url: https://me.mashable.com/mobile/78002/motorola-signature-27-unveiled-motorola-has-a-new-flagship-phone-and-its-a-doozy
+              - generic [ref=f46e390]:
+                - generic [ref=f46e391]: "Motorola Signature 27 unveiled: Motorola has a new flagship phone, and it's a doozy"
+                - generic [ref=f46e392]: It launches later this month starting at $1,599, and crams in a lot of premium features to try to justify that price.
+                - time [ref=f46e393]: Nov. 5, 2026
+          - listitem [ref=f46e394]:
+            - link "Amazon ditches GrubHub for Uber Eats, effective immediately See the new Uber Eats perks for Amazon Prime members. Nov. 5, 2026" [ref=f46e395] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77993/amazon-ditches-grubhub-for-uber-eats-effective-immediately
+              - generic [ref=f46e396]:
+                - generic [ref=f46e397]: Amazon ditches GrubHub for Uber Eats, effective immediately
+                - generic [ref=f46e398]: See the new Uber Eats perks for Amazon Prime members.
+                - time [ref=f46e399]: Nov. 5, 2026
+          - listitem [ref=f46e400]:
+            - link "Sony re-releases '80s Walkman headphones with a modern twist, and I got to try them Thankfully, they're much cheaper than the nearly $6,000 gold-plated Walkman. Nov. 5, 2026" [ref=f46e401] [cursor=pointer]:
+              - /url: https://me.mashable.com/headphones/77996/sony-re-releases-80s-walkman-headphones-with-a-modern-twist-and-i-got-to-try-them
+              - generic [ref=f46e402]:
+                - generic [ref=f46e403]: Sony re-releases '80s Walkman headphones with a modern twist, and I got to try them
+                - generic [ref=f46e404]: Thankfully, they're much cheaper than the nearly $6,000 gold-plated Walkman.
+                - time [ref=f46e405]: Nov. 5, 2026
+          - listitem [ref=f46e406]:
+            - 'link "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era Apple''s newest machine has the best laptop display in the world. Nov. 5, 2026" [ref=f46e407] [cursor=pointer]':
+              - /url: https://me.mashable.com/laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+              - generic [ref=f46e408]:
+                - generic [ref=f46e409]: "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era"
+                - generic [ref=f46e410]: Apple's newest machine has the best laptop display in the world.
+                - time [ref=f46e411]: Nov. 5, 2026
+          - listitem [ref=f46e412]:
+            - 'link "M6 MacBook Pro review: A quietly excellent laptop Anything you can do I can do better (except gaming). Nov. 5, 2026" [ref=f46e413] [cursor=pointer]':
+              - /url: https://me.mashable.com/laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+              - generic [ref=f46e414]:
+                - generic [ref=f46e415]: "M6 MacBook Pro review: A quietly excellent laptop"
+                - generic [ref=f46e416]: Anything you can do I can do better (except gaming).
+                - time [ref=f46e417]: Nov. 5, 2026
+          - listitem [ref=f46e418]:
+            - 'link "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone Apple’s introduction of the PROLED XDR touchscreen on the redesigned M5 Pro and M5 Max MacBook Pro shatters over a decade of personal computing dogma, but whether this touch-enabled workstation justifies its premium price depends entirely on your daily creative, development, and mobile workflow. Nov. 5, 2026" [ref=f46e419] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77979/touchscreen-mac-vs-traditional-laptop-why-apples-newest-pro-notebook-is-not-for-everyone
+              - generic [ref=f46e420]:
+                - generic [ref=f46e421]: "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone"
+                - generic [ref=f46e422]: Apple’s introduction of the PROLED XDR touchscreen on the redesigned M5 Pro and M5 Max MacBook Pro shatters over a decade of personal computing dogma, but whether this touch-enabled workstation justifies its premium price depends entirely on your daily creative, development, and mobile workflow.
+                - time [ref=f46e423]: Nov. 5, 2026
+          - listitem [ref=f46e424]:
+            - 'link "Apple is cutting AI spending for employees: Monthly caps as low as $25 per worker In an aggressive corporate cost-containment initiative, Apple has begun restricting internal spending on third-party generative artificial intelligence tools for its workforce, instituting strict approval workflows and monthly expense caps as low as $25 per employee for non-engineering staff. Nov. 5, 2026" [ref=f46e425] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77978/apple-is-cutting-ai-spending-for-employees-monthly-caps-as-low-as-25-per-worker
+              - generic [ref=f46e426]:
+                - generic [ref=f46e427]: "Apple is cutting AI spending for employees: Monthly caps as low as $25 per worker"
+                - generic [ref=f46e428]: In an aggressive corporate cost-containment initiative, Apple has begun restricting internal spending on third-party generative artificial intelligence tools for its workforce, instituting strict approval workflows and monthly expense caps as low as $25 per employee for non-engineering staff.
+                - time [ref=f46e429]: Nov. 5, 2026
+          - listitem [ref=f46e430]:
+            - link "Motorola revives ‘moto one’ branding with Snapdragon 8 Gen 5 processor In an unexpected portfolio revival, regulatory component listings and a fresh Geekbench benchmark entry have revealed a new high-end Motorola smartphone bearing the historic \"moto one\" moniker, equipped with Qualcomm’s flagship Snapdragon 8 Gen 5 chipset and 15W Qi wireless charging. Nov. 5, 2026" [ref=f46e431] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77974/motorola-revives-moto-one-branding-with-snapdragon-8-gen-5-processor
+              - generic [ref=f46e432]:
+                - generic [ref=f46e433]: Motorola revives ‘moto one’ branding with Snapdragon 8 Gen 5 processor
+                - generic [ref=f46e434]: In an unexpected portfolio revival, regulatory component listings and a fresh Geekbench benchmark entry have revealed a new high-end Motorola smartphone bearing the historic "moto one" moniker, equipped with Qualcomm’s flagship Snapdragon 8 Gen 5 chipset and 15W Qi wireless charging.
+                - time [ref=f46e435]: Nov. 5, 2026
+          - listitem [ref=f46e437]:
+            - link "Samsung needs the Galaxy Buds 5 to be a home run or it’s officially game over Nothing short of a game changer will do. Nov. 5, 2026" [ref=f46e438] [cursor=pointer]:
+              - /url: https://me.mashable.com/earbuds/77983/samsung-needs-the-galaxy-buds-5-to-be-a-home-run-or-its-officially-game-over
+              - generic [ref=f46e439]:
+                - generic [ref=f46e440]: Samsung needs the Galaxy Buds 5 to be a home run or it’s officially game over
+                - generic [ref=f46e441]: Nothing short of a game changer will do.
+                - time [ref=f46e442]: Nov. 5, 2026
+          - listitem [ref=f46e443]:
+            - 'link "iPhone 20 leaks dispute all-glass rumors: Dynamic Island retained on 2027 flagship Hopes for a completely uninterrupted, all-glass display on Apple’s 20th-anniversary iPhone Pro have been tempered by fresh supply-chain disclosures, which confirm that technical hurdles with under-display optical clarity will force Apple to retain a physical Dynamic Island cutout for the 2027 milestone release. Nov. 5, 2026" [ref=f46e444] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77961/iphone-20-leaks-dispute-all-glass-rumors-dynamic-island-retained-on-2027-flagship
+              - generic [ref=f46e445]:
+                - generic [ref=f46e446]: "iPhone 20 leaks dispute all-glass rumors: Dynamic Island retained on 2027 flagship"
+                - generic [ref=f46e447]: Hopes for a completely uninterrupted, all-glass display on Apple’s 20th-anniversary iPhone Pro have been tempered by fresh supply-chain disclosures, which confirm that technical hurdles with under-display optical clarity will force Apple to retain a physical Dynamic Island cutout for the 2027 milestone release.
+                - time [ref=f46e448]: Nov. 5, 2026
+          - listitem [ref=f46e449]:
+            - 'link "Galaxy S27 Ultra display leak: Samsung improves hardware-level viewing angle privacy Supply-chain disclosures reveal that Samsung Display is engineering a refined hardware-level Privacy Display for the upcoming Galaxy S27 Pro and Galaxy S27 Ultra, utilizing micro-louvre liquid-crystal layers to block side-angle viewing at the flip of a software switch without reducing peak brightness. Nov. 5, 2026" [ref=f46e450] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77954/galaxy-s27-ultra-display-leak-samsung-improves-hardware-level-viewing-angle-privacy
+              - generic [ref=f46e451]:
+                - generic [ref=f46e452]: "Galaxy S27 Ultra display leak: Samsung improves hardware-level viewing angle privacy"
+                - generic [ref=f46e453]: Supply-chain disclosures reveal that Samsung Display is engineering a refined hardware-level Privacy Display for the upcoming Galaxy S27 Pro and Galaxy S27 Ultra, utilizing micro-louvre liquid-crystal layers to block side-angle viewing at the flip of a software switch without reducing peak brightness.
+                - time [ref=f46e454]: Nov. 5, 2026
+          - listitem [ref=f46e455]:
+            - link "Microsoft turns Xbox Series X into a snapping alligator to celebrate wildlife gaming Microsoft has unveiled one of the wildest custom console designs in gaming history, transforming the monolithic Xbox Series X into an alligator complete with textured reptilian scales, raised amber eyes, and a snapping jaw housing the disc drive slot. Nov. 5, 2026" [ref=f46e456] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77966/microsoft-turns-xbox-series-x-into-a-snapping-alligator-to-celebrate-wildlife-gaming
+              - generic [ref=f46e457]:
+                - generic [ref=f46e458]: Microsoft turns Xbox Series X into a snapping alligator to celebrate wildlife gaming
+                - generic [ref=f46e459]: Microsoft has unveiled one of the wildest custom console designs in gaming history, transforming the monolithic Xbox Series X into an alligator complete with textured reptilian scales, raised amber eyes, and a snapping jaw housing the disc drive slot.
+                - time [ref=f46e460]: Nov. 5, 2026
+          - listitem [ref=f46e461]:
+            - 'link "ChatGPT can now make animated GIFs: How OpenAI’s newest visual tool works OpenAI has officially updated ChatGPT with its next-generation Images 2.6 multimodal vision model, enabling subscribers to generate, edit, and export animated looping GIFs directly within chat conversations using natural language prompts. Nov. 5, 2026" [ref=f46e462] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77963/chatgpt-can-now-make-animated-gifs-how-openais-newest-visual-tool-works
+              - generic [ref=f46e463]:
+                - generic [ref=f46e464]: "ChatGPT can now make animated GIFs: How OpenAI’s newest visual tool works"
+                - generic [ref=f46e465]: OpenAI has officially updated ChatGPT with its next-generation Images 2.6 multimodal vision model, enabling subscribers to generate, edit, and export animated looping GIFs directly within chat conversations using natural language prompts.
+                - time [ref=f46e466]: Nov. 5, 2026
+          - listitem [ref=f46e467]:
+            - link "This rumor about Apple's 'anniversary iPhone'? We tend to believe it. The dream of an iPhone with an uninterrupted display will have to wait. Nov. 5, 2026" [ref=f46e468] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77965/this-rumor-about-apples-anniversary-iphone-we-tend-to-believe-it
+              - generic [ref=f46e469]:
+                - generic [ref=f46e470]: This rumor about Apple's 'anniversary iPhone'? We tend to believe it.
+                - generic [ref=f46e471]: The dream of an iPhone with an uninterrupted display will have to wait.
+                - time [ref=f46e472]: Nov. 5, 2026
+          - listitem [ref=f46e473]:
+            - link "ChatGPT now lets you generate GIFs OpenAI's new Image 2.6 model can create an animated GIF from a text prompt or image. Nov. 5, 2026" [ref=f46e474] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77935/chatgpt-now-lets-you-generate-gifs
+              - generic [ref=f46e475]:
+                - generic [ref=f46e476]: ChatGPT now lets you generate GIFs
+                - generic [ref=f46e477]: OpenAI's new Image 2.6 model can create an animated GIF from a text prompt or image.
+                - time [ref=f46e478]: Nov. 5, 2026
+          - listitem [ref=f46e479]:
+            - link "$6 billion Binance hack started with a fake job interview The attack has been linked to North Korean hackers. Nov. 5, 2026" [ref=f46e480] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77937/6-billion-binance-hack-started-with-a-fake-job-interview
+              - generic [ref=f46e481]:
+                - generic [ref=f46e482]: $6 billion Binance hack started with a fake job interview
+                - generic [ref=f46e483]: The attack has been linked to North Korean hackers.
+                - time [ref=f46e484]: Nov. 5, 2026
+          - listitem [ref=f46e486]:
+            - 'link "Midterms deliver clear message: ''The AI reckoning is here'' The AI backlash had been brewing for awhile. Midterm voters made it official. Nov. 5, 2026" [ref=f46e487] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech-industry/77939/midterms-deliver-clear-message-the-ai-reckoning-is-here
+              - generic [ref=f46e488]:
+                - generic [ref=f46e489]: "Midterms deliver clear message: 'The AI reckoning is here'"
+                - generic [ref=f46e490]: The AI backlash had been brewing for awhile. Midterm voters made it official.
+                - time [ref=f46e491]: Nov. 5, 2026
+          - listitem [ref=f46e492]:
+            - link "Scammers are using AI to fake images of lost pets, demand ransom for their return, according to report If your pet goes missing, beware of these scams. Nov. 4, 2026" [ref=f46e493] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77945/scammers-are-using-ai-to-fake-images-of-lost-pets-demand-ransom-for-their-return-according-to-report
+              - generic [ref=f46e494]:
+                - generic [ref=f46e495]: Scammers are using AI to fake images of lost pets, demand ransom for their return, according to report
+                - generic [ref=f46e496]: If your pet goes missing, beware of these scams.
+                - time [ref=f46e497]: Nov. 4, 2026
+          - listitem [ref=f46e498]:
+            - link "Voters approved more than 40 measures to slow or ban data center growth Americans made their voices heard on the divisive issue. Nov. 4, 2026" [ref=f46e499] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77946/voters-approved-more-than-40-measures-to-slow-or-ban-data-center-growth
+              - generic [ref=f46e500]:
+                - generic [ref=f46e501]: Voters approved more than 40 measures to slow or ban data center growth
+                - generic [ref=f46e502]: Americans made their voices heard on the divisive issue.
+                - time [ref=f46e503]: Nov. 4, 2026
+          - listitem [ref=f46e504]:
+            - link "Is YouTube getting a separate social networking app? It could also just be an experimental testing ground. Nov. 4, 2026" [ref=f46e505] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77947/is-youtube-getting-a-separate-social-networking-app
+              - generic [ref=f46e506]:
+                - generic [ref=f46e507]: Is YouTube getting a separate social networking app?
+                - generic [ref=f46e508]: It could also just be an experimental testing ground.
+                - time [ref=f46e509]: Nov. 4, 2026
+          - listitem [ref=f46e510]:
+            - 'link "Hands-on: Xbox launches lightweight Nano Controller, and it''s just right for me This little controller is targeted at smaller hands, but larger ones may enjoy it as well. Nov. 4, 2026" [ref=f46e511] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77948/hands-on-xbox-launches-lightweight-nano-controller-and-its-just-right-for-me
+              - generic [ref=f46e512]:
+                - generic [ref=f46e513]: "Hands-on: Xbox launches lightweight Nano Controller, and it's just right for me"
+                - generic [ref=f46e514]: This little controller is targeted at smaller hands, but larger ones may enjoy it as well.
+                - time [ref=f46e515]: Nov. 4, 2026
+          - listitem [ref=f46e516]:
+            - link "Uh-oh, did your 2026 Kindle just come apart? Keep calm and read this. The redesigned Kindle has a back panel that comes off. It's supposed to, but we've experienced some issues with the design. Nov. 4, 2026" [ref=f46e517] [cursor=pointer]:
+              - /url: https://me.mashable.com/tablets/77949/uh-oh-did-your-2026-kindle-just-come-apart-keep-calm-and-read-this
+              - generic [ref=f46e518]:
+                - generic [ref=f46e519]: Uh-oh, did your 2026 Kindle just come apart? Keep calm and read this.
+                - generic [ref=f46e520]: The redesigned Kindle has a back panel that comes off. It's supposed to, but we've experienced some issues with the design.
+                - time [ref=f46e521]: Nov. 4, 2026
+          - listitem [ref=f46e522]:
+            - link "Netflix's AI-powered search lets you search by your mood Start with picking a theme, from \"Something Light\" to \"Scare Me.\" Nov. 4, 2026" [ref=f46e523] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77950/netflixs-ai-powered-search-lets-you-search-by-your-mood
+              - generic [ref=f46e524]:
+                - generic [ref=f46e525]: Netflix's AI-powered search lets you search by your mood
+                - generic [ref=f46e526]: Start with picking a theme, from "Something Light" to "Scare Me."
+                - time [ref=f46e527]: Nov. 4, 2026
+          - listitem [ref=f46e528]:
+            - 'link "Xbox made a five-foot alligator that ate an Xbox Series X: How to win the Xbox Series X-BITE Yes, Xbox actually built a functioning alligator console. What''s weird about that? Nov. 4, 2026" [ref=f46e529] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77951/xbox-made-a-five-foot-alligator-that-ate-an-xbox-series-x-how-to-win-the-xbox-series-x-bite
+              - generic [ref=f46e530]:
+                - generic [ref=f46e531]: "Xbox made a five-foot alligator that ate an Xbox Series X: How to win the Xbox Series X-BITE"
+                - generic [ref=f46e532]: Yes, Xbox actually built a functioning alligator console. What's weird about that?
+                - time [ref=f46e533]: Nov. 4, 2026
+          - listitem [ref=f46e535]:
+            - link "Apple's new 18+ app limits mean little for dating apps, a lot for AI companions Most dating apps are for over 18s, but AI companions are another story. Nov. 4, 2026" [ref=f46e536] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77956/apples-new-18-app-limits-mean-little-for-dating-apps-a-lot-for-ai-companions
+              - generic [ref=f46e537]:
+                - generic [ref=f46e538]: Apple's new 18+ app limits mean little for dating apps, a lot for AI companions
+                - generic [ref=f46e539]: Most dating apps are for over 18s, but AI companions are another story.
+                - time [ref=f46e540]: Nov. 4, 2026
+          - listitem [ref=f46e541]:
+            - link "iPhone 18 leaks reveal 120Hz screen, 2nm A20 chip, and $899 starting price tag Supply-chain disclosures and insider leaks on Weibo indicate that Apple’s upcoming baseline iPhone 18 will feature an unprecedented $100 price increase, making it the most expensive standard iPhone in history as Apple absorbs the costs of 2nm A20 silicon and 120Hz ProMotion displays. Nov. 4, 2026" [ref=f46e542] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77930/iphone-18-leaks-reveal-120hz-screen-2nm-a20-chip-and-899-starting-price-tag
+              - generic [ref=f46e543]:
+                - generic [ref=f46e544]: iPhone 18 leaks reveal 120Hz screen, 2nm A20 chip, and $899 starting price tag
+                - generic [ref=f46e545]: Supply-chain disclosures and insider leaks on Weibo indicate that Apple’s upcoming baseline iPhone 18 will feature an unprecedented $100 price increase, making it the most expensive standard iPhone in history as Apple absorbs the costs of 2nm A20 silicon and 120Hz ProMotion displays.
+                - time [ref=f46e546]: Nov. 4, 2026
+        - separator [ref=f46e547]
+        - button "Show more" [ref=f46e549] [cursor=pointer]
+  - contentinfo [ref=f46e554]:
+    - list [ref=f46e560]:
+      - listitem [ref=f46e561]:
+        - link "Video" [ref=f46e562] [cursor=pointer]:
+          - /url: /video/
+      - listitem [ref=f46e563]:
+        - link "Entertainment" [ref=f46e564] [cursor=pointer]:
+          - /url: /entertainment/
+      - listitem [ref=f46e565]:
+        - link "Culture" [ref=f46e566] [cursor=pointer]:
+          - /url: /culture/
+      - listitem [ref=f46e567]:
+        - link "Tech" [ref=f46e568] [cursor=pointer]:
+          - /url: /tech/
+      - listitem [ref=f46e569]:
+        - link "Science" [ref=f46e570] [cursor=pointer]:
+          - /url: /science/
+      - listitem [ref=f46e571]:
+        - link "Social Good" [ref=f46e572] [cursor=pointer]:
+          - /url: /social-good/
+      - listitem [ref=f46e573]:
+        - link "Mobility" [ref=f46e574] [cursor=pointer]:
+          - /url: /mobility/
+      - listitem [ref=f46e575]:
+        - link "Sports" [ref=f46e576] [cursor=pointer]:
+          - /url: sports
+      - listitem [ref=f46e577]:
+        - link "Women of Progress" [ref=f46e578] [cursor=pointer]:
+          - /url: https://me.mashable.com/women-of-progress
+    - list [ref=f46e579]:
+      - listitem [ref=f46e580]:
+        - link "Contact" [ref=f46e581] [cursor=pointer]:
+          - /url: "mailto:mashable@forkmedia.ae "
+      - listitem [ref=f46e582]:
+        - link "Advertise" [ref=f46e583] [cursor=pointer]:
+          - /url: mailto:advertise@forkmedia.ae
+      - listitem [ref=f46e584]:
+        - link "User Agreement" [ref=f46e585] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1107/user-agreement
+      - listitem [ref=f46e586]:
+        - link "Privacy Policy" [ref=f46e587] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1106/privacy-policy
+      - listitem [ref=f46e588]:
+        - link "Cookie Policy" [ref=f46e589] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1108/cookie-policy
+    - list [ref=f46e590]:
+      - listitem [ref=f46e591]:
+        - link [ref=f46e592] [cursor=pointer]:
+          - /url: https://www.facebook.com/mashableme
+      - listitem [ref=f46e595]:
+        - link [ref=f46e596] [cursor=pointer]:
+          - /url: https://x.com/Mashable_ME
+    - generic [ref=f46e599]:
+      - combobox [ref=f46e602]:
+        - option "Change Region" [disabled] [selected]
+        - option "Mashable"
+        - option "Mashable Australia"
+        - option "India"
+        - option "Italy"
+        - option "Middle East"
+        - option "Benelux"
+        - option "Turkey"
+        - option "Southeast Asia"
+        - option "Mashable UK"
+        - option "World.Mashable.com"
+      - link [ref=f46e603] [cursor=pointer]:
+        - /url: https://world.ziffdavis.com
+      - text: ©2005-2026 Mashable ME is operated under licence by Fork Media Group Pvt. Ltd.

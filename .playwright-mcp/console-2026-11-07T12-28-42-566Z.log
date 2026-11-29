@@ -1,0 +1,113 @@
+[    2452ms] [WARNING] [GPT] PubAdsService.disableInitialLoad is deprecated, use googletag.setConfig({disableInitialLoad: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611040101/pubads_impl.js?cb=122882131:22
+[    7572ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[    7672ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[   10729ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:1
+[   12909ms] [LOG] Running deferred function 0 {src: https://cdn.onesignal.com/sdks/OneSignalSDK.js, id: _OneSignal} @ https://me.mashable.com/s/bundle_mashable.js?464:9
+[   13065ms] [LOG] Running deferred function 1 function(){ICMS.tcf2loader.push(a)} @ https://me.mashable.com/s/bundle_mashable.js?464:9
+[   14703ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14709ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14711ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   20131ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[   14703ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14709ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14711ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   50131ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&redir=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dspotxchange_dbm%26google_hm%3D%24SPOTX_BASE64_USER_ID:0
+[   50323ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&uid=CAESEDMQx6IaXihoSWatRg2gXWw&google_cver=1:0
+[   53138ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:1
+[   54658ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[   56030ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[   56031ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[   57754ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57758ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57762ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   61175ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[   14703ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14709ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14711ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57754ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57758ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57762ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   50131ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&redir=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dspotxchange_dbm%26google_hm%3D%24SPOTX_BASE64_USER_ID:0
+[   50323ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&uid=CAESEDMQx6IaXihoSWatRg2gXWw&google_cver=1:0
+[   97823ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[   98267ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:1
+[  100441ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  100447ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  102770ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102811ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102819ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  229725ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-matching?id=11:0
+[  229730ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-registering?dataProviderId=141&userId=CAESEIG3Vovc-a8W8IC7H2lwaUI&google_cver=1:0
+[   14703ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14709ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14711ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57754ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57758ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57762ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102770ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102811ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102819ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   50131ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&redir=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dspotxchange_dbm%26google_hm%3D%24SPOTX_BASE64_USER_ID:0
+[   50323ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&uid=CAESEDMQx6IaXihoSWatRg2gXWw&google_cver=1:0
+[  229725ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-matching?id=11:0
+[  229730ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-registering?dataProviderId=141&userId=CAESEIG3Vovc-a8W8IC7H2lwaUI&google_cver=1:0
+[  235276ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[  235761ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:1
+[  238656ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  238658ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  240745ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240759ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240785ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  244369ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[   14703ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14709ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14711ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57754ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57758ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57762ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102770ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102811ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102819ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240745ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240759ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240785ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   50131ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&redir=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dspotxchange_dbm%26google_hm%3D%24SPOTX_BASE64_USER_ID:0
+[   50323ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&uid=CAESEDMQx6IaXihoSWatRg2gXWw&google_cver=1:0
+[  229725ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-matching?id=11:0
+[  229730ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-registering?dataProviderId=141&userId=CAESEIG3Vovc-a8W8IC7H2lwaUI&google_cver=1:0
+[  280543ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:1
+[  282678ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  282681ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  282757ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[  284178ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  284185ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  284194ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  287666ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[   14703ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14709ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   14711ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57754ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57758ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   57762ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102770ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102811ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  102819ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240745ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240759ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  240785ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  284178ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  284185ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  284194ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[   50131ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&redir=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dspotxchange_dbm%26google_hm%3D%24SPOTX_BASE64_USER_ID:0
+[   50323ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&uid=CAESEDMQx6IaXihoSWatRg2gXWw&google_cver=1:0
+[  229725ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-matching?id=11:0
+[  229730ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://ads.stickyadstv.com/user-registering?dataProviderId=141&userId=CAESEIG3Vovc-a8W8IC7H2lwaUI&google_cver=1:0
+[  326065ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:1
+[  326368ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0
+[  327797ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  327800ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com" from accessing a frame with origin "https://me.mashable.com". Protocols, domains, and ports must match.
+[  329620ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  329625ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  329633ms] [WARNING] No available adapters. @ https://00d3846fc61c7a5434fb650a26ffaa2c.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html:0
+[  333096ms] [WARNING] The resource https://sm.mashable.com/t/mashable_me/photo/default/hvi81rcaoaaqxcv_v86j.2880.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://me.mashable.com/tech/:0

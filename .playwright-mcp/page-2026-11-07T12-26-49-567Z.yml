@@ -1,0 +1,614 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - img "sprite-hamburger" [ref=f2e5] [cursor=pointer]
+      - link [ref=f2e7] [cursor=pointer]:
+        - /url: https://me.mashable.com
+      - navigation:
+        - img "sprite-search-solid" [ref=f2e55]
+  - iframe [ref=f2e60]:
+    - generic [ref=f5e1]:
+      - generic [ref=f5e6]:
+        - link [ref=f5e11] [cursor=pointer]:
+          - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvHJZBRnvatPvN8G12cAP17HpmAT10eSgigG2xLa4iRam8YbjoAIQASC8mqWYAWCzhoCAsC6gAYSMmbwCyAEB4AIAqAMByAPLBKoE1AJP0GAtF6cgktNGv-taGIfF77PXymPYG3PWenn1u_dNDiHsyJs192iI7imMc_MIUt10qPbEZR3oQiw-MOzthVJq9Jeiajwn5L2LMrCGQQ_5YkHr1otFGhA-vNW2yYjjhLV7Z_KClfrfSzPYgsSGVXN45IbQwlOr25QRosOOT84NL28njcKEcaqtbyKyVmQex7yrEl8Zo1VXrurLZB8YDjpRLr8mh4jnIJRt3JrED-X7jRx88elG_9pjq55O3oNuX_cbA0eAILq_-gobROsUF1SPBAXnUUJfrSxbd11PQ3zIbBO-eywc2lJ4eX2eLNfcDuC1oiQD5nAJal__IW5d2PRL9aPplwlhPZhgiSgMHVVA6_n0AA0GS6XC6n7W7LTOXE1ir4ow7XGtAkSyTUezL71SRSpQjbVf3rEKSlK1BpLFc9GxLBU0XWS45xGoaE8TeK06TdXtwASH65q67QXgBAGIBZ7v4ZJZgAfbuoPYAagHqeuxAqgHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgH_uixAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgHn-GxAqgHpuuxAqgH1ckbqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMwiAYRABGJ0BMgiKgoCAgICACDoPgECAwICAgICogAKog4AYSL39wTpY2NTGvO31lwNgAbEJ1QziKb6J9VKACgOYCwHICwGiDDQqCgoI9vKxAvDfsQJiAgoAahoKGGNvbS5zcy5hbmRyb2lkLnVnYy50cmlsbHgBiAEBkAEBqg0CRUfIDQHiDRMIuPbHvO31lwMVwVoWAh3XWBpD6g0TCM7kyLzt9ZcDFcFaFgId11gaQ_ANAogO____________AbAO_LuGhRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxNzA3ODM3OTU5UAa6FwI4AaoYFwkAAAAAUGEBQRIKMTcwNzgzNzk1ORgBshgJEgLoWRgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE&num=1&cid=CAQShwIAogo4dR14BCnS4xCubG5f2X6HIJgRWSpEPJM0jYp4opHYtOFoEX_zI9Wxs1SLbIcHca5DA9K-fy923jWEI4T3TitTYnLsVsVzaQ5PuMeivmNks0ifOvrZ6b_9wenGcY8qGWITnDiVeV3ntY02do_xRpL4bK39SyweczfONHpKNFVZ46vhU5jrkxN3zoGS-DhDLtG0BAwdzpyUOywdabW_F8VNhuCjq1t_DDLQNNjJ3yHiv4vNe3g0QkJ2ik3qZYuO2rqSmgyhIv7ZM577qJtSHYEScfL4rHk3gWyyxHo0qge2HCHFwumcsDGv986c0H92QuWkuSPpAtqxJFczl-sb-KXJAo8BVhgB&sig=AOD64_2wSNzqKnDWacbRwXGZjuMyi69Anw&rf=1&nb=19&adurl=https://getstarted.tiktok.com/brandnew-meta%3Flang%3Den%26attr_source%3Dgoogle%26attr_medium%3Dpmax-ad%26attr_campaign_id%3D23930080728%26funnel%3DProspecting%26targeting%3Dall%26creative%3DTier6000%26gad_source%3D5%26gad_campaignid%3D23930107806%26gclid%3DEAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE
+          - img "TikTok" [ref=f5e12]
+        - generic [ref=f5e13]:
+          - generic [ref=f5e15]:
+            - generic "TikTok" [ref=f5e16]:
+              - link "TikTok" [ref=f5e17] [cursor=pointer]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvHJZBRnvatPvN8G12cAP17HpmAT10eSgigG2xLa4iRam8YbjoAIQASC8mqWYAWCzhoCAsC6gAYSMmbwCyAEB4AIAqAMByAPLBKoE1AJP0GAtF6cgktNGv-taGIfF77PXymPYG3PWenn1u_dNDiHsyJs192iI7imMc_MIUt10qPbEZR3oQiw-MOzthVJq9Jeiajwn5L2LMrCGQQ_5YkHr1otFGhA-vNW2yYjjhLV7Z_KClfrfSzPYgsSGVXN45IbQwlOr25QRosOOT84NL28njcKEcaqtbyKyVmQex7yrEl8Zo1VXrurLZB8YDjpRLr8mh4jnIJRt3JrED-X7jRx88elG_9pjq55O3oNuX_cbA0eAILq_-gobROsUF1SPBAXnUUJfrSxbd11PQ3zIbBO-eywc2lJ4eX2eLNfcDuC1oiQD5nAJal__IW5d2PRL9aPplwlhPZhgiSgMHVVA6_n0AA0GS6XC6n7W7LTOXE1ir4ow7XGtAkSyTUezL71SRSpQjbVf3rEKSlK1BpLFc9GxLBU0XWS45xGoaE8TeK06TdXtwASH65q67QXgBAGIBZ7v4ZJZgAfbuoPYAagHqeuxAqgHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgH_uixAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgHn-GxAqgHpuuxAqgH1ckbqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMwiAYRABGJ0BMgiKgoCAgICACDoPgECAwICAgICogAKog4AYSL39wTpY2NTGvO31lwNgAbEJ1QziKb6J9VKACgOYCwHICwGiDDQqCgoI9vKxAvDfsQJiAgoAahoKGGNvbS5zcy5hbmRyb2lkLnVnYy50cmlsbHgBiAEBkAEBqg0CRUfIDQHiDRMIuPbHvO31lwMVwVoWAh3XWBpD6g0TCM7kyLzt9ZcDFcFaFgId11gaQ_ANAogO____________AbAO_LuGhRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxNzA3ODM3OTU5UAa6FwI4AaoYFwkAAAAAUGEBQRIKMTcwNzgzNzk1ORgBshgJEgLoWRgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE&num=1&cid=CAQShwIAogo4dR14BCnS4xCubG5f2X6HIJgRWSpEPJM0jYp4opHYtOFoEX_zI9Wxs1SLbIcHca5DA9K-fy923jWEI4T3TitTYnLsVsVzaQ5PuMeivmNks0ifOvrZ6b_9wenGcY8qGWITnDiVeV3ntY02do_xRpL4bK39SyweczfONHpKNFVZ46vhU5jrkxN3zoGS-DhDLtG0BAwdzpyUOywdabW_F8VNhuCjq1t_DDLQNNjJ3yHiv4vNe3g0QkJ2ik3qZYuO2rqSmgyhIv7ZM577qJtSHYEScfL4rHk3gWyyxHo0qge2HCHFwumcsDGv986c0H92QuWkuSPpAtqxJFczl-sb-KXJAo8BVhgB&sig=AOD64_2wSNzqKnDWacbRwXGZjuMyi69Anw&rf=1&nb=1&adurl=https://getstarted.tiktok.com/brandnew-meta%3Flang%3Den%26attr_source%3Dgoogle%26attr_medium%3Dpmax-ad%26attr_campaign_id%3D23930080728%26funnel%3DProspecting%26targeting%3Dall%26creative%3DTier6000%26gad_source%3D5%26gad_campaignid%3D23930107806%26gclid%3DEAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE
+            - generic "TikTok" [ref=f5e18]:
+              - link "Claim EGP 300,000 Coupon Today" [ref=f5e19] [cursor=pointer]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvHJZBRnvatPvN8G12cAP17HpmAT10eSgigG2xLa4iRam8YbjoAIQASC8mqWYAWCzhoCAsC6gAYSMmbwCyAEB4AIAqAMByAPLBKoE1AJP0GAtF6cgktNGv-taGIfF77PXymPYG3PWenn1u_dNDiHsyJs192iI7imMc_MIUt10qPbEZR3oQiw-MOzthVJq9Jeiajwn5L2LMrCGQQ_5YkHr1otFGhA-vNW2yYjjhLV7Z_KClfrfSzPYgsSGVXN45IbQwlOr25QRosOOT84NL28njcKEcaqtbyKyVmQex7yrEl8Zo1VXrurLZB8YDjpRLr8mh4jnIJRt3JrED-X7jRx88elG_9pjq55O3oNuX_cbA0eAILq_-gobROsUF1SPBAXnUUJfrSxbd11PQ3zIbBO-eywc2lJ4eX2eLNfcDuC1oiQD5nAJal__IW5d2PRL9aPplwlhPZhgiSgMHVVA6_n0AA0GS6XC6n7W7LTOXE1ir4ow7XGtAkSyTUezL71SRSpQjbVf3rEKSlK1BpLFc9GxLBU0XWS45xGoaE8TeK06TdXtwASH65q67QXgBAGIBZ7v4ZJZgAfbuoPYAagHqeuxAqgHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgH_uixAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgHn-GxAqgHpuuxAqgH1ckbqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMwiAYRABGJ0BMgiKgoCAgICACDoPgECAwICAgICogAKog4AYSL39wTpY2NTGvO31lwNgAbEJ1QziKb6J9VKACgOYCwHICwGiDDQqCgoI9vKxAvDfsQJiAgoAahoKGGNvbS5zcy5hbmRyb2lkLnVnYy50cmlsbHgBiAEBkAEBqg0CRUfIDQHiDRMIuPbHvO31lwMVwVoWAh3XWBpD6g0TCM7kyLzt9ZcDFcFaFgId11gaQ_ANAogO____________AbAO_LuGhRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxNzA3ODM3OTU5UAa6FwI4AaoYFwkAAAAAUGEBQRIKMTcwNzgzNzk1ORgBshgJEgLoWRgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE&num=1&cid=CAQShwIAogo4dR14BCnS4xCubG5f2X6HIJgRWSpEPJM0jYp4opHYtOFoEX_zI9Wxs1SLbIcHca5DA9K-fy923jWEI4T3TitTYnLsVsVzaQ5PuMeivmNks0ifOvrZ6b_9wenGcY8qGWITnDiVeV3ntY02do_xRpL4bK39SyweczfONHpKNFVZ46vhU5jrkxN3zoGS-DhDLtG0BAwdzpyUOywdabW_F8VNhuCjq1t_DDLQNNjJ3yHiv4vNe3g0QkJ2ik3qZYuO2rqSmgyhIv7ZM577qJtSHYEScfL4rHk3gWyyxHo0qge2HCHFwumcsDGv986c0H92QuWkuSPpAtqxJFczl-sb-KXJAo8BVhgB&sig=AOD64_2wSNzqKnDWacbRwXGZjuMyi69Anw&rf=1&nb=0&adurl=https://getstarted.tiktok.com/brandnew-meta%3Flang%3Den%26attr_source%3Dgoogle%26attr_medium%3Dpmax-ad%26attr_campaign_id%3D23930080728%26funnel%3DProspecting%26targeting%3Dall%26creative%3DTier6000%26gad_source%3D5%26gad_campaignid%3D23930107806%26gclid%3DEAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE
+          - generic "TikTok" [ref=f5e22]:
+            - link "Tap into a unique user base and inspire shopping with our powerful ad platform." [ref=f5e23] [cursor=pointer]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvHJZBRnvatPvN8G12cAP17HpmAT10eSgigG2xLa4iRam8YbjoAIQASC8mqWYAWCzhoCAsC6gAYSMmbwCyAEB4AIAqAMByAPLBKoE1AJP0GAtF6cgktNGv-taGIfF77PXymPYG3PWenn1u_dNDiHsyJs192iI7imMc_MIUt10qPbEZR3oQiw-MOzthVJq9Jeiajwn5L2LMrCGQQ_5YkHr1otFGhA-vNW2yYjjhLV7Z_KClfrfSzPYgsSGVXN45IbQwlOr25QRosOOT84NL28njcKEcaqtbyKyVmQex7yrEl8Zo1VXrurLZB8YDjpRLr8mh4jnIJRt3JrED-X7jRx88elG_9pjq55O3oNuX_cbA0eAILq_-gobROsUF1SPBAXnUUJfrSxbd11PQ3zIbBO-eywc2lJ4eX2eLNfcDuC1oiQD5nAJal__IW5d2PRL9aPplwlhPZhgiSgMHVVA6_n0AA0GS6XC6n7W7LTOXE1ir4ow7XGtAkSyTUezL71SRSpQjbVf3rEKSlK1BpLFc9GxLBU0XWS45xGoaE8TeK06TdXtwASH65q67QXgBAGIBZ7v4ZJZgAfbuoPYAagHqeuxAqgHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgH_uixAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgHn-GxAqgHpuuxAqgH1ckbqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMwiAYRABGJ0BMgiKgoCAgICACDoPgECAwICAgICogAKog4AYSL39wTpY2NTGvO31lwNgAbEJ1QziKb6J9VKACgOYCwHICwGiDDQqCgoI9vKxAvDfsQJiAgoAahoKGGNvbS5zcy5hbmRyb2lkLnVnYy50cmlsbHgBiAEBkAEBqg0CRUfIDQHiDRMIuPbHvO31lwMVwVoWAh3XWBpD6g0TCM7kyLzt9ZcDFcFaFgId11gaQ_ANAogO____________AbAO_LuGhRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxNzA3ODM3OTU5UAa6FwI4AaoYFwkAAAAAUGEBQRIKMTcwNzgzNzk1ORgBshgJEgLoWRgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE&num=1&cid=CAQShwIAogo4dR14BCnS4xCubG5f2X6HIJgRWSpEPJM0jYp4opHYtOFoEX_zI9Wxs1SLbIcHca5DA9K-fy923jWEI4T3TitTYnLsVsVzaQ5PuMeivmNks0ifOvrZ6b_9wenGcY8qGWITnDiVeV3ntY02do_xRpL4bK39SyweczfONHpKNFVZ46vhU5jrkxN3zoGS-DhDLtG0BAwdzpyUOywdabW_F8VNhuCjq1t_DDLQNNjJ3yHiv4vNe3g0QkJ2ik3qZYuO2rqSmgyhIv7ZM577qJtSHYEScfL4rHk3gWyyxHo0qge2HCHFwumcsDGv986c0H92QuWkuSPpAtqxJFczl-sb-KXJAo8BVhgB&sig=AOD64_2wSNzqKnDWacbRwXGZjuMyi69Anw&rf=1&nb=7&adurl=https://getstarted.tiktok.com/brandnew-meta%3Flang%3Den%26attr_source%3Dgoogle%26attr_medium%3Dpmax-ad%26attr_campaign_id%3D23930080728%26funnel%3DProspecting%26targeting%3Dall%26creative%3DTier6000%26gad_source%3D5%26gad_campaignid%3D23930107806%26gclid%3DEAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE
+              - text: Tap into a unique user base and inspireshopping with our powerful ad platform.
+        - link "LEARN MORE" [ref=f5e25] [cursor=pointer]:
+          - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CvHJZBRnvatPvN8G12cAP17HpmAT10eSgigG2xLa4iRam8YbjoAIQASC8mqWYAWCzhoCAsC6gAYSMmbwCyAEB4AIAqAMByAPLBKoE1AJP0GAtF6cgktNGv-taGIfF77PXymPYG3PWenn1u_dNDiHsyJs192iI7imMc_MIUt10qPbEZR3oQiw-MOzthVJq9Jeiajwn5L2LMrCGQQ_5YkHr1otFGhA-vNW2yYjjhLV7Z_KClfrfSzPYgsSGVXN45IbQwlOr25QRosOOT84NL28njcKEcaqtbyKyVmQex7yrEl8Zo1VXrurLZB8YDjpRLr8mh4jnIJRt3JrED-X7jRx88elG_9pjq55O3oNuX_cbA0eAILq_-gobROsUF1SPBAXnUUJfrSxbd11PQ3zIbBO-eywc2lJ4eX2eLNfcDuC1oiQD5nAJal__IW5d2PRL9aPplwlhPZhgiSgMHVVA6_n0AA0GS6XC6n7W7LTOXE1ir4ow7XGtAkSyTUezL71SRSpQjbVf3rEKSlK1BpLFc9GxLBU0XWS45xGoaE8TeK06TdXtwASH65q67QXgBAGIBZ7v4ZJZgAfbuoPYAagHqeuxAqgHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgH_uixAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgHn-GxAqgHpuuxAqgH1ckbqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMwiAYRABGJ0BMgiKgoCAgICACDoPgECAwICAgICogAKog4AYSL39wTpY2NTGvO31lwNgAbEJ1QziKb6J9VKACgOYCwHICwGiDDQqCgoI9vKxAvDfsQJiAgoAahoKGGNvbS5zcy5hbmRyb2lkLnVnYy50cmlsbHgBiAEBkAEBqg0CRUfIDQHiDRMIuPbHvO31lwMVwVoWAh3XWBpD6g0TCM7kyLzt9ZcDFcFaFgId11gaQ_ANAogO____________AbAO_LuGhRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxNzA3ODM3OTU5UAa6FwI4AaoYFwkAAAAAUGEBQRIKMTcwNzgzNzk1ORgBshgJEgLoWRgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE&num=1&cid=CAQShwIAogo4dR14BCnS4xCubG5f2X6HIJgRWSpEPJM0jYp4opHYtOFoEX_zI9Wxs1SLbIcHca5DA9K-fy923jWEI4T3TitTYnLsVsVzaQ5PuMeivmNks0ifOvrZ6b_9wenGcY8qGWITnDiVeV3ntY02do_xRpL4bK39SyweczfONHpKNFVZ46vhU5jrkxN3zoGS-DhDLtG0BAwdzpyUOywdabW_F8VNhuCjq1t_DDLQNNjJ3yHiv4vNe3g0QkJ2ik3qZYuO2rqSmgyhIv7ZM577qJtSHYEScfL4rHk3gWyyxHo0qge2HCHFwumcsDGv986c0H92QuWkuSPpAtqxJFczl-sb-KXJAo8BVhgB&sig=AOD64_2wSNzqKnDWacbRwXGZjuMyi69Anw&rf=1&nb=8&adurl=https://getstarted.tiktok.com/brandnew-meta%3Flang%3Den%26attr_source%3Dgoogle%26attr_medium%3Dpmax-ad%26attr_campaign_id%3D23930080728%26funnel%3DProspecting%26targeting%3Dall%26creative%3DTier6000%26gad_source%3D5%26gad_campaignid%3D23930107806%26gclid%3DEAIaIQobChMIk4bKvO31lwMVwVoWAh3XWBpDEAEYASAAEgLXHvD_BwE
+      - generic [ref=f5e31] [cursor=pointer]
+      - button [ref=f5e36] [cursor=pointer]
+      - iframe
+  - generic [ref=f2e61]:
+    - generic [ref=f2e62]:
+      - link [ref=f2e63] [cursor=pointer]:
+        - /url: /entertainment/77962/ramayana-part-1-review-forget-the-controversies-ranbir-kapoor-and-yash-deliver-an-epic-mythology-mas
+        - 'img "‘Ramayana: Part 1’ review: Forget the controversies, Ranbir Kapoor and Yash deliver an epic mythology masterpiece" [ref=f2e65]'
+      - link [ref=f2e68] [cursor=pointer]:
+        - /url: /entertainment/77962/ramayana-part-1-review-forget-the-controversies-ranbir-kapoor-and-yash-deliver-an-epic-mythology-mas
+        - heading "Ranbir Kapoor impresses, Yash is terrifying, but Ravi Dubey steals the show. Nitesh Tiwari delivers a visually breathtaking mythological epic packed with spectacular performances, powerful emotions, and a Diwali spectacle worth every minute." [level=2] [ref=f2e69]
+        - 'heading "‘Ramayana: Part 1’ review: Forget the controversies, Ranbir Kapoor and Yash deliver an epic mythology masterpiece" [level=1] [ref=f2e70]'
+    - generic [ref=f2e72]:
+      - 'link "Entertainment ''The Remarried Empress'' review: A royal romance worth watching despite its noticeable flaws" [ref=f2e74] [cursor=pointer]':
+        - /url: /entertainment/77932/the-remarried-empress-review-a-royal-romance-worth-watching-despite-its-noticeable-flaws
+        - generic [ref=f2e75]: Entertainment
+        - generic [ref=f2e76]: "'The Remarried Empress' review: A royal romance worth watching despite its noticeable flaws"
+      - separator [ref=f2e77]
+      - 'link "Entertainment ''Dead-End Job'' review: Lee Jae-wook''s Netflix K-drama takes workplace horror into the supernatural" [ref=f2e79] [cursor=pointer]':
+        - /url: /entertainment/77815/dead-end-job-review-lee-jae-wooks-netflix-k-drama-takes-workplace-horror-into-the-supernatural
+        - generic [ref=f2e80]: Entertainment
+        - generic [ref=f2e81]: "'Dead-End Job' review: Lee Jae-wook's Netflix K-drama takes workplace horror into the supernatural"
+      - separator [ref=f2e82]
+      - 'link "Entertainment ''Final Table'' review: Ahn Hyo-seop and Hong Hwa-yeon deliver a delicious K-drama with plenty of promise" [ref=f2e84] [cursor=pointer]':
+        - /url: /entertainment/77554/final-table-review-ahn-hyo-seop-and-hong-hwa-yeon-deliver-a-delicious-k-drama-with-plenty-of-promise
+        - generic [ref=f2e85]: Entertainment
+        - generic [ref=f2e86]: "'Final Table' review: Ahn Hyo-seop and Hong Hwa-yeon deliver a delicious K-drama with plenty of promise"
+  - generic [ref=f2e88]:
+    - generic [ref=f2e89]:
+      - generic [ref=f2e91]:
+        - heading "Tech" [level=3] [ref=f2e92]
+        - link [ref=f2e94] [cursor=pointer]:
+          - /url: /tech/77954/galaxy-s27-ultra-display-leak-samsung-improves-hardware-level-viewing-angle-privacy
+        - link "Tech" [ref=f2e95] [cursor=pointer]:
+          - /url: /tech/77954/galaxy-s27-ultra-display-leak-samsung-improves-hardware-level-viewing-angle-privacy
+        - 'link "Galaxy S27 Ultra display leak: Samsung improves hardware-level viewing angle privacy" [ref=f2e96] [cursor=pointer]':
+          - /url: /tech/77954/galaxy-s27-ultra-display-leak-samsung-improves-hardware-level-viewing-angle-privacy
+        - separator [ref=f2e97]
+        - link "Tech" [ref=f2e98] [cursor=pointer]:
+          - /url: /tech/77979/touchscreen-mac-vs-traditional-laptop-why-apples-newest-pro-notebook-is-not-for-everyone
+        - 'link "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone" [ref=f2e99] [cursor=pointer]':
+          - /url: /tech/77979/touchscreen-mac-vs-traditional-laptop-why-apples-newest-pro-notebook-is-not-for-everyone
+        - separator [ref=f2e100]
+        - link "Tech" [ref=f2e101] [cursor=pointer]:
+          - /url: /tech/77974/motorola-revives-moto-one-branding-with-snapdragon-8-gen-5-processor
+        - link "Motorola revives ‘moto one’ branding with Snapdragon 8 Gen 5 processor" [ref=f2e102] [cursor=pointer]:
+          - /url: /tech/77974/motorola-revives-moto-one-branding-with-snapdragon-8-gen-5-processor
+        - link "More Tech" [ref=f2e103] [cursor=pointer]:
+          - /url: /tech
+      - generic [ref=f2e107]:
+        - heading "Entertainment" [level=3] [ref=f2e108]
+        - link [ref=f2e110] [cursor=pointer]:
+          - /url: /entertainment/77969/ramayana-part-1-ending-who-was-jatayu-mythology-lore-and-hanuman-reveal-post-credit-explained
+        - link "Entertainment" [ref=f2e111] [cursor=pointer]:
+          - /url: /entertainment/77969/ramayana-part-1-ending-who-was-jatayu-mythology-lore-and-hanuman-reveal-post-credit-explained
+        - 'link "‘Ramayana: Part 1’ ending: Who was Jatayu? Mythology lore and Hanuman reveal post-credit explained" [ref=f2e112] [cursor=pointer]':
+          - /url: /entertainment/77969/ramayana-part-1-ending-who-was-jatayu-mythology-lore-and-hanuman-reveal-post-credit-explained
+        - separator [ref=f2e113]
+        - link "Entertainment" [ref=f2e114] [cursor=pointer]:
+          - /url: /entertainment/77870/dead-end-job-ending-explained-does-hyeok-jun-save-his-father-what-is-the-secret-behind-spider-staffi
+        - 'link "''Dead-End Job'' ending explained: Does Hyeok-jun save his father? What is the secret behind Spider Staffing Agency?" [ref=f2e115] [cursor=pointer]':
+          - /url: /entertainment/77870/dead-end-job-ending-explained-does-hyeok-jun-save-his-father-what-is-the-secret-behind-spider-staffi
+        - separator [ref=f2e116]
+        - link "Entertainment" [ref=f2e117] [cursor=pointer]:
+          - /url: /entertainment/77886/king-ed-sheeran-reveals-backstory-behind-working-on-shah-rukh-khans-song-tu-mil-jaaye
+        - 'link "''KING'': Ed Sheeran reveals backstory behind working on Shah Rukh Khan''s song ''Tu Mil Jaaye''" [ref=f2e118] [cursor=pointer]':
+          - /url: /entertainment/77886/king-ed-sheeran-reveals-backstory-behind-working-on-shah-rukh-khans-song-tu-mil-jaaye
+        - link "More Entertainment" [ref=f2e119] [cursor=pointer]:
+          - /url: /entertainment
+      - generic [ref=f2e124]:
+        - heading "Trending" [level=3] [ref=f2e125]
+        - generic [ref=f2e126]:
+          - 'link "Jesús de Miguel dies after on-pitch collision: Andorra goalkeeper Jesús Owono faces police investigation" [ref=f2e127] [cursor=pointer]':
+            - /url: /sports/77913/jesus-de-miguel-dies-after-on-pitch-collision-andorra-goalkeeper-jesus-owono-faces-police-investigat
+          - separator [ref=f2e128]
+        - generic [ref=f2e129]:
+          - link "Donald Trump brutally roasted with AI memes after Democrats’ landslide victory in US midterm elections 2026" [ref=f2e130] [cursor=pointer]:
+            - /url: /culture/77921/donald-trump-brutally-roasted-with-ai-memes-after-democrats-landslide-victory-in-us-midterm-election
+          - separator [ref=f2e131]
+        - generic [ref=f2e132]:
+          - link "Who is Larissa Portnoff? Ex-Miss Teen USA contestant accuses Donald Trump of sexual abuse at 8" [ref=f2e133] [cursor=pointer]:
+            - /url: /culture/77860/who-is-larissa-portnoff-ex-miss-teen-usa-contestant-accuses-donald-trump-of-sexual-abuse-at-8
+          - separator [ref=f2e134]
+    - generic [ref=f2e137]:
+      - heading "Watch Now" [level=2] [ref=f2e138]
+      - generic [ref=f2e139]:
+        - generic [ref=f2e141]:
+          - link [ref=f2e143] [cursor=pointer]:
+            - /url: /culture/77262/i-thought-id-never-play-for-india-the-dubai-journey-ep-42
+          - link "“I Thought I’d Never Play for India” | The Dubai Journey Ep - 42" [ref=f2e144] [cursor=pointer]:
+            - /url: /culture/77262/i-thought-id-never-play-for-india-the-dubai-journey-ep-42
+        - generic [ref=f2e146]:
+          - link [ref=f2e148] [cursor=pointer]:
+            - /url: /culture/75096/shankar-mahadevan-on-music-family-his-incredible-dubai-journey-the-dubai-journey-ep-40
+          - link "Shankar Mahadevan on Music, Family, & His Incredible Dubai Journey | The Dubai Journey Ep - 40" [ref=f2e149] [cursor=pointer]:
+            - /url: /culture/75096/shankar-mahadevan-on-music-family-his-incredible-dubai-journey-the-dubai-journey-ep-40
+        - generic [ref=f2e151]:
+          - link [ref=f2e153] [cursor=pointer]:
+            - /url: /culture/74518/why-lana-ibdah-loves-her-chevrolet-camaro-rs-history-on-wheels-ep-02
+          - link "Why Lana Ibdah Loves Her Chevrolet Camaro RS | History on Wheels Ep - 02" [ref=f2e154] [cursor=pointer]:
+            - /url: /culture/74518/why-lana-ibdah-loves-her-chevrolet-camaro-rs-history-on-wheels-ep-02
+        - generic [ref=f2e156]:
+          - link [ref=f2e158] [cursor=pointer]:
+            - /url: /culture/74271/how-dubais-watch-king-built-a-luxury-empire-khaled-mohammad-ebrahimi-the-dubai-journey-39
+          - link "How Dubai's Watch King Built a Luxury Empire | Khaled Mohammad Ebrahimi | The Dubai Journey 39" [ref=f2e159] [cursor=pointer]:
+            - /url: /culture/74271/how-dubais-watch-king-built-a-luxury-empire-khaled-mohammad-ebrahimi-the-dubai-journey-39
+      - link "More Video" [ref=f2e160] [cursor=pointer]:
+        - /url: /video
+    - generic [ref=f2e163]:
+      - generic [ref=f2e164]:
+        - heading "Social Good" [level=3] [ref=f2e165]
+        - link "More Social Good" [ref=f2e166] [cursor=pointer]:
+          - /url: /social-good
+      - generic [ref=f2e169]:
+        - generic [ref=f2e171]:
+          - link [ref=f2e173] [cursor=pointer]:
+            - /url: /tech/77820/its-harder-than-ever-to-spot-fake-content-online-here-are-some-strategies
+          - link "Tech" [ref=f2e174] [cursor=pointer]:
+            - /url: /tech/77820/its-harder-than-ever-to-spot-fake-content-online-here-are-some-strategies
+          - link "It's harder than ever to spot fake content online. Here are some strategies." [ref=f2e175] [cursor=pointer]:
+            - /url: /tech/77820/its-harder-than-ever-to-spot-fake-content-online-here-are-some-strategies
+        - generic [ref=f2e177]:
+          - link [ref=f2e179] [cursor=pointer]:
+            - /url: /tech/77823/is-it-legit-how-to-tell-if-that-website-or-social-media-account-is-a-scam
+          - link "Tech" [ref=f2e180] [cursor=pointer]:
+            - /url: /tech/77823/is-it-legit-how-to-tell-if-that-website-or-social-media-account-is-a-scam
+          - link "Is it legit? How to tell if that website or social media account is a scam" [ref=f2e181] [cursor=pointer]:
+            - /url: /tech/77823/is-it-legit-how-to-tell-if-that-website-or-social-media-account-is-a-scam
+        - generic [ref=f2e183]:
+          - link [ref=f2e185] [cursor=pointer]:
+            - /url: /tech/77786/voice-cloning-scams-how-to-protect-yourself-from-audio-deepfakes
+          - link "Tech" [ref=f2e186] [cursor=pointer]:
+            - /url: /tech/77786/voice-cloning-scams-how-to-protect-yourself-from-audio-deepfakes
+          - 'link "Voice cloning scams: How to protect yourself from audio deepfakes" [ref=f2e187] [cursor=pointer]':
+            - /url: /tech/77786/voice-cloning-scams-how-to-protect-yourself-from-audio-deepfakes
+    - generic [ref=f2e188]:
+      - generic [ref=f2e190]:
+        - heading "Life" [level=3] [ref=f2e191]
+        - link [ref=f2e193] [cursor=pointer]:
+          - /url: /culture/77988/diwali-2026-dates-in-dubai-check-lakshmi-pujan-dhanteras-choti-diwali-bhai-dooj-puja-timings-and-ful
+        - link "Culture" [ref=f2e194] [cursor=pointer]:
+          - /url: /culture/77988/diwali-2026-dates-in-dubai-check-lakshmi-pujan-dhanteras-choti-diwali-bhai-dooj-puja-timings-and-ful
+        - 'link "Diwali 2026 dates in Dubai: Check Lakshmi Pujan, Dhanteras, Choti Diwali, Bhai Dooj puja timings and full schedule" [ref=f2e195] [cursor=pointer]':
+          - /url: /culture/77988/diwali-2026-dates-in-dubai-check-lakshmi-pujan-dhanteras-choti-diwali-bhai-dooj-puja-timings-and-ful
+        - separator [ref=f2e196]
+        - link "Culture" [ref=f2e197] [cursor=pointer]:
+          - /url: /culture/77990/diwali-2026-abu-dhabi-dates-lakshmi-pujan-bhai-dooj-auspicious-puja-timings-and-full-schedule
+        - 'link "Diwali 2026 Abu Dhabi dates: Lakshmi Pujan, Bhai Dooj auspicious puja timings and full schedule" [ref=f2e198] [cursor=pointer]':
+          - /url: /culture/77990/diwali-2026-abu-dhabi-dates-lakshmi-pujan-bhai-dooj-auspicious-puja-timings-and-full-schedule
+        - separator [ref=f2e199]
+        - link "Culture" [ref=f2e200] [cursor=pointer]:
+          - /url: /culture/77991/diwali-2026-wishes-heartfelt-greetings-messages-quotes-instagram-captions-and-whatsapp-status-to-sha
+        - 'link "Diwali 2026 wishes: Heartfelt greetings, messages, quotes, Instagram captions and WhatsApp status to share" [ref=f2e201] [cursor=pointer]':
+          - /url: /culture/77991/diwali-2026-wishes-heartfelt-greetings-messages-quotes-instagram-captions-and-whatsapp-status-to-sha
+        - link "More Life" [ref=f2e202] [cursor=pointer]:
+          - /url: /life
+      - generic [ref=f2e206]:
+        - heading "Review" [level=3] [ref=f2e207]
+        - link [ref=f2e209] [cursor=pointer]:
+          - /url: /laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+        - link "Laptops" [ref=f2e210] [cursor=pointer]:
+          - /url: /laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+        - 'link "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era" [ref=f2e211] [cursor=pointer]':
+          - /url: /laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+        - separator [ref=f2e212]
+        - link "Laptops" [ref=f2e213] [cursor=pointer]:
+          - /url: /laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+        - 'link "M6 MacBook Pro review: A quietly excellent laptop" [ref=f2e214] [cursor=pointer]':
+          - /url: /laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+        - separator [ref=f2e215]
+        - link "Tablets" [ref=f2e216] [cursor=pointer]:
+          - /url: /tablets/77896/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match
+        - 'link "I reviewed the new iPad mini: It’s the best Apple tablet, with a price to match" [ref=f2e217] [cursor=pointer]':
+          - /url: /tablets/77896/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match
+        - link "More Review" [ref=f2e218] [cursor=pointer]:
+          - /url: /article/review
+      - generic [ref=f2e222]:
+        - heading "Roundup" [level=3] [ref=f2e223]
+        - link [ref=f2e225] [cursor=pointer]:
+          - /url: /tech/77738/best-audio-players-for-kids-screen-free-entertainment-for-the-whole-family
+        - link "Tech" [ref=f2e226] [cursor=pointer]:
+          - /url: /tech/77738/best-audio-players-for-kids-screen-free-entertainment-for-the-whole-family
+        - 'link "Best audio players for kids: Screen-free entertainment for the whole family" [ref=f2e227] [cursor=pointer]':
+          - /url: /tech/77738/best-audio-players-for-kids-screen-free-entertainment-for-the-whole-family
+        - separator [ref=f2e228]
+        - link "Earbuds" [ref=f2e229] [cursor=pointer]:
+          - /url: /earbuds/77320/the-10-best-cheap-wireless-earbuds-tested-by-audio-experts
+        - link "The 10 best cheap wireless earbuds, tested by audio experts" [ref=f2e230] [cursor=pointer]:
+          - /url: /earbuds/77320/the-10-best-cheap-wireless-earbuds-tested-by-audio-experts
+        - separator [ref=f2e231]
+        - link "Mobile" [ref=f2e232] [cursor=pointer]:
+          - /url: /mobile/76806/the-11-best-phones-of-2026-tested-by-experts
+        - link "The 11 best phones of 2026, tested by experts" [ref=f2e233] [cursor=pointer]:
+          - /url: /mobile/76806/the-11-best-phones-of-2026-tested-by-experts
+        - link "More Roundup" [ref=f2e234] [cursor=pointer]:
+          - /url: /article/roundup
+    - generic [ref=f2e238]:
+      - heading "Science" [level=2] [ref=f2e240]
+      - generic [ref=f2e241]:
+        - generic [ref=f2e243]:
+          - link [ref=f2e245] [cursor=pointer]:
+            - /url: /space/77784/nasa-reaches-out-to-commercial-space-industry-for-help-saving-legendary-hubble-space-telescope
+          - link "NASA reaches out to commercial space industry for help saving legendary Hubble Space Telescope" [ref=f2e246] [cursor=pointer]:
+            - /url: /space/77784/nasa-reaches-out-to-commercial-space-industry-for-help-saving-legendary-hubble-space-telescope
+        - generic [ref=f2e248]:
+          - link [ref=f2e250] [cursor=pointer]:
+            - /url: /science/77857/inside-the-worlds-most-powerful-x-ray-laser
+          - link "Inside the world's most powerful X-ray laser" [ref=f2e251] [cursor=pointer]:
+            - /url: /science/77857/inside-the-worlds-most-powerful-x-ray-laser
+        - generic [ref=f2e253]:
+          - link [ref=f2e255] [cursor=pointer]:
+            - /url: /space/77794/this-martian-meteorite-just-got-dubbed-a-rosetta-stone-heres-why
+          - link "This Martian meteorite just got dubbed a 'Rosetta Stone.' Here's why." [ref=f2e256] [cursor=pointer]:
+            - /url: /space/77794/this-martian-meteorite-just-got-dubbed-a-rosetta-stone-heres-why
+        - generic [ref=f2e258]:
+          - link [ref=f2e260] [cursor=pointer]:
+            - /url: /space/77847/nasas-voyager-1-gives-mission-control-another-moment-of-panic
+          - link "NASA's Voyager 1 gives mission control another moment of panic" [ref=f2e261] [cursor=pointer]:
+            - /url: /space/77847/nasas-voyager-1-gives-mission-control-another-moment-of-panic
+      - link "More Science" [ref=f2e263] [cursor=pointer]:
+        - /url: /science
+    - generic [ref=f2e267]:
+      - heading "Deals" [level=2] [ref=f2e269]
+      - generic [ref=f2e270]:
+        - generic [ref=f2e272]:
+          - link [ref=f2e274] [cursor=pointer]:
+            - /url: /tech/54479/theres-a-cheaper-alternative-to-ankers-maggo-portable-iphone-charger
+          - link "There's a cheaper alternative to Anker's MagGo portable iPhone charger" [ref=f2e275] [cursor=pointer]:
+            - /url: /tech/54479/theres-a-cheaper-alternative-to-ankers-maggo-portable-iphone-charger
+        - generic [ref=f2e277]:
+          - link [ref=f2e279] [cursor=pointer]:
+            - /url: /entertainment/52294/turn-your-telly-into-a-window-to-the-world-with-magellantv-documentaries
+          - link "Turn your telly into a window to the world with MagellanTV documentaries" [ref=f2e280] [cursor=pointer]:
+            - /url: /entertainment/52294/turn-your-telly-into-a-window-to-the-world-with-magellantv-documentaries
+        - generic [ref=f2e282]:
+          - link [ref=f2e284] [cursor=pointer]:
+            - /url: /tech/52228/creative-block-1minai-is-the-shortcut-you-deserve
+          - link "Creative block? 1min.AI is the shortcut you deserve." [ref=f2e285] [cursor=pointer]:
+            - /url: /tech/52228/creative-block-1minai-is-the-shortcut-you-deserve
+        - generic [ref=f2e287]:
+          - link [ref=f2e289] [cursor=pointer]:
+            - /url: /tech/48348/lifetime-storage-for-a-lifetime-of-memories-2tb-in-your-pocket
+          - link "Lifetime storage for a lifetime of memories — 2TB in your pocket" [ref=f2e290] [cursor=pointer]:
+            - /url: /tech/48348/lifetime-storage-for-a-lifetime-of-memories-2tb-in-your-pocket
+      - link "More Deals" [ref=f2e292] [cursor=pointer]:
+        - /url: /article/deal
+    - main [ref=f2e295]:
+      - generic [ref=f2e296]:
+        - heading "Latest" [level=3] [ref=f2e297]
+        - list [ref=f2e299]:
+          - listitem [ref=f2e300]:
+            - link "Kourtney Kardashian and Travis Barker heading for divorce? Reality TV star breaks silence Kourtney Kardashian has finally addressed rumours that her marriage to Travis Barker is in trouble. During the latest episode of 'The Kardashians,' she revealed that her publicist had contacted her after a magazine published a report that she and Barker were living separately and splitting up. Nov. 6, 2026" [ref=f2e301] [cursor=pointer]:
+              - /url: https://me.mashable.com/entertainment/78018/kourtney-kardashian-and-travis-barker-heading-for-divorce-reality-tv-star-breaks-silence
+              - generic [ref=f2e302]:
+                - generic [ref=f2e303]: Kourtney Kardashian and Travis Barker heading for divorce? Reality TV star breaks silence
+                - generic [ref=f2e304]: Kourtney Kardashian has finally addressed rumours that her marriage to Travis Barker is in trouble. During the latest episode of 'The Kardashians,' she revealed that her publicist had contacted her after a magazine published a report that she and Barker were living separately and splitting up.
+                - time [ref=f2e305]: Nov. 6, 2026
+          - listitem [ref=f2e306]:
+            - link "EA releases 25 legendary PC games on Steam with modern Windows compatibility In an unexpected win for video game preservation and PC gaming history, Electronic Arts has officially released 25 classic retro PC games on Steam, updating legendary franchises like Command & Conquer, SimCity, Populous, and Dungeon Keeper with modern Windows compatibility and Steam Deck optimization. Nov. 6, 2026" [ref=f2e307] [cursor=pointer]:
+              - /url: https://me.mashable.com/gaming/78023/ea-releases-25-legendary-pc-games-on-steam-with-modern-windows-compatibility
+              - generic [ref=f2e308]:
+                - generic [ref=f2e309]: EA releases 25 legendary PC games on Steam with modern Windows compatibility
+                - generic [ref=f2e310]: In an unexpected win for video game preservation and PC gaming history, Electronic Arts has officially released 25 classic retro PC games on Steam, updating legendary franchises like Command & Conquer, SimCity, Populous, and Dungeon Keeper with modern Windows compatibility and Steam Deck optimization.
+                - time [ref=f2e311]: Nov. 6, 2026
+          - listitem [ref=f2e312]:
+            - 'link "Meta brings conversational AI avatars to live video calls: Features and rollout detailed Meta has announced that users in the United States can now engage in real-time two-way video calls with their personalized Muse AI avatars across Instagram and Messenger, featuring synchronized lip movement, dynamic facial expressions, and natural speech synthesis. Nov. 6, 2026" [ref=f2e313] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/78022/meta-brings-conversational-ai-avatars-to-live-video-calls-features-and-rollout-detailed
+              - generic [ref=f2e314]:
+                - generic [ref=f2e315]: "Meta brings conversational AI avatars to live video calls: Features and rollout detailed"
+                - generic [ref=f2e316]: Meta has announced that users in the United States can now engage in real-time two-way video calls with their personalized Muse AI avatars across Instagram and Messenger, featuring synchronized lip movement, dynamic facial expressions, and natural speech synthesis.
+                - time [ref=f2e317]: Nov. 6, 2026
+          - listitem [ref=f2e318]:
+            - link "Sony revives original 1979 Walkman headphones with modern USB-C connection Sony has officially revived its iconic 1979 MDR-3 Walkman on-ear headphones as the updated MDR-3R, preserving the vintage lightweight silver-and-orange aesthetic while introducing modern USB-C lossless digital connectivity and a Stranger Things limited edition. Nov. 6, 2026" [ref=f2e319] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78021/sony-revives-original-1979-walkman-headphones-with-modern-usb-c-connection
+              - generic [ref=f2e320]:
+                - generic [ref=f2e321]: Sony revives original 1979 Walkman headphones with modern USB-C connection
+                - generic [ref=f2e322]: Sony has officially revived its iconic 1979 MDR-3 Walkman on-ear headphones as the updated MDR-3R, preserving the vintage lightweight silver-and-orange aesthetic while introducing modern USB-C lossless digital connectivity and a Stranger Things limited edition.
+                - time [ref=f2e323]: Nov. 6, 2026
+          - listitem [ref=f2e324]:
+            - 'link "OpenAI debuts GPT-6 Cyber: AI tool designed to stop corporate cyberattacks OpenAI has officially launched GPT-6 Cyber, a specialized frontier reasoning model engineered for defensive enterprise cybersecurity that can identify hundreds of software vulnerabilities while incorporating strict architectural safeguards to prevent the model from being repurposed for rogue offensive hacking. Nov. 6, 2026" [ref=f2e325] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/78020/openai-debuts-gpt-6-cyber-ai-tool-designed-to-stop-corporate-cyberattacks
+              - generic [ref=f2e326]:
+                - generic [ref=f2e327]: "OpenAI debuts GPT-6 Cyber: AI tool designed to stop corporate cyberattacks"
+                - generic [ref=f2e328]: OpenAI has officially launched GPT-6 Cyber, a specialized frontier reasoning model engineered for defensive enterprise cybersecurity that can identify hundreds of software vulnerabilities while incorporating strict architectural safeguards to prevent the model from being repurposed for rogue offensive hacking.
+                - time [ref=f2e329]: Nov. 6, 2026
+          - listitem [ref=f2e330]:
+            - 'link "Samsung Android XR smart glasses: Release timeline, camera specs, and UAE pre-order date Following their initial preview at Galaxy Unpacked, supply-chain reports and retail channel disclosures have confirmed that Samsung’s first Android XR smart glasses will officially open for consumer pre-orders in mid-December, featuring audio speakers, a high-resolution camera, and built-in multimodal AI assistance without a display screen. Nov. 6, 2026" [ref=f2e331] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/78019/samsung-android-xr-smart-glasses-release-timeline-camera-specs-and-uae-pre-order-date
+              - generic [ref=f2e332]:
+                - generic [ref=f2e333]: "Samsung Android XR smart glasses: Release timeline, camera specs, and UAE pre-order date"
+                - generic [ref=f2e334]: Following their initial preview at Galaxy Unpacked, supply-chain reports and retail channel disclosures have confirmed that Samsung’s first Android XR smart glasses will officially open for consumer pre-orders in mid-December, featuring audio speakers, a high-resolution camera, and built-in multimodal AI assistance without a display screen.
+                - time [ref=f2e335]: Nov. 6, 2026
+          - listitem [ref=f2e336]:
+            - 'link "Best prompts for Diwali 2026 wishes: Generate personalised festive greetings on ChatGPT, Gemini and more Crafting personalized, thoughtful holiday greetings can be challenging during the busy festive season, but these seven carefully structured generative artificial intelligence prompts will help anyone produce warm, culturally respectful, and memorable Diwali wishes for family, close friends, corporate colleagues, and social media platforms. Nov. 6, 2026" [ref=f2e337] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/78007/best-prompts-for-diwali-2026-wishes-generate-personalised-festive-greetings-on-chatgpt-gemini-and-mo
+              - generic [ref=f2e338]:
+                - generic [ref=f2e339]: "Best prompts for Diwali 2026 wishes: Generate personalised festive greetings on ChatGPT, Gemini and more"
+                - generic [ref=f2e340]: Crafting personalized, thoughtful holiday greetings can be challenging during the busy festive season, but these seven carefully structured generative artificial intelligence prompts will help anyone produce warm, culturally respectful, and memorable Diwali wishes for family, close friends, corporate colleagues, and social media platforms.
+                - time [ref=f2e341]: Nov. 6, 2026
+          - listitem [ref=f2e343]:
+            - link "Airbnb is building an AI travel agent The new agent will launch next year, furthering Airbnb's enthusiastic investment in AI. Nov. 6, 2026" [ref=f2e344] [cursor=pointer]:
+              - /url: https://me.mashable.com/travel/78008/airbnb-is-building-an-ai-travel-agent
+              - generic [ref=f2e345]:
+                - generic [ref=f2e346]: Airbnb is building an AI travel agent
+                - generic [ref=f2e347]: The new agent will launch next year, furthering Airbnb's enthusiastic investment in AI.
+                - time [ref=f2e348]: Nov. 6, 2026
+          - listitem [ref=f2e349]:
+            - 'link "Nana defends relationship with ex-BIGBANG member TOP as online hate continues: '' What terrible mistake have I made?'' In October 2026, Nana and former BIGBANG member TOP confirmed their relationship, sparking mixed reactions online. The actress has finally addressed those opposing her relationship with the rapper, sharing a heartfelt statement in which she stood up for her personal freedom. Nov. 6, 2026" [ref=f2e350] [cursor=pointer]':
+              - /url: https://me.mashable.com/entertainment/78006/nana-defends-relationship-with-ex-bigbang-member-top-as-online-hate-continues-what-terrible-mistake
+              - generic [ref=f2e351]:
+                - generic [ref=f2e352]: "Nana defends relationship with ex-BIGBANG member TOP as online hate continues: ' What terrible mistake have I made?'"
+                - generic [ref=f2e353]: In October 2026, Nana and former BIGBANG member TOP confirmed their relationship, sparking mixed reactions online. The actress has finally addressed those opposing her relationship with the rapper, sharing a heartfelt statement in which she stood up for her personal freedom.
+                - time [ref=f2e354]: Nov. 6, 2026
+          - listitem [ref=f2e355]:
+            - link "What happened to Kimmarie Johnson? 'Dude, Where's My Car?' actress dies at 50 Kimmarie Johnson, best known for her roles in 'Beverly Hills, 90210' and 'Dude, Where's My Car?,' has passed away at age 50. Over the years, she also appeared in projects such as 'V.I.P.' and 'Wanda at Large.' Nov. 6, 2026" [ref=f2e356] [cursor=pointer]:
+              - /url: https://me.mashable.com/entertainment/78005/what-happened-to-kimmarie-johnson-dude-wheres-my-car-actress-dies-at-50
+              - generic [ref=f2e357]:
+                - generic [ref=f2e358]: What happened to Kimmarie Johnson? 'Dude, Where's My Car?' actress dies at 50
+                - generic [ref=f2e359]: Kimmarie Johnson, best known for her roles in 'Beverly Hills, 90210' and 'Dude, Where's My Car?,' has passed away at age 50. Over the years, she also appeared in projects such as 'V.I.P.' and 'Wanda at Large.'
+                - time [ref=f2e360]: Nov. 6, 2026
+          - listitem [ref=f2e361]:
+            - link "Who is Melanie Perkins? Inside the life and net worth of Canva’s CEO From facing over a hundred rejections across Silicon Valley to building an intuitive design empire serving hundreds of millions worldwide, Canva chief executive Melanie Perkins has emerged as one of the most influential self-made women in global technology, pairing massive personal wealth with an ambitious pledge to give it away. Nov. 6, 2026" [ref=f2e362] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78003/who-is-melanie-perkins-inside-the-life-and-net-worth-of-canvas-ceo
+              - generic [ref=f2e363]:
+                - generic [ref=f2e364]: Who is Melanie Perkins? Inside the life and net worth of Canva’s CEO
+                - generic [ref=f2e365]: From facing over a hundred rejections across Silicon Valley to building an intuitive design empire serving hundreds of millions worldwide, Canva chief executive Melanie Perkins has emerged as one of the most influential self-made women in global technology, pairing massive personal wealth with an ambitious pledge to give it away.
+                - time [ref=f2e366]: Nov. 6, 2026
+          - listitem [ref=f2e367]:
+            - link "Portugal legend Cristiano Ronaldo announces retirement from international football Football legend Cristiano Ronaldo has announced his retirement from international football, bringing an end to his incredible 23-year journey with Portugal. The 41-year-old made the announcement on November 5, 2026, through a message shared on social media. Nov. 6, 2026" [ref=f2e368] [cursor=pointer]:
+              - /url: https://me.mashable.com/sports/78004/portugal-legend-cristiano-ronaldo-announces-retirement-from-international-football
+              - generic [ref=f2e369]:
+                - generic [ref=f2e370]: Portugal legend Cristiano Ronaldo announces retirement from international football
+                - generic [ref=f2e371]: Football legend Cristiano Ronaldo has announced his retirement from international football, bringing an end to his incredible 23-year journey with Portugal. The 41-year-old made the announcement on November 5, 2026, through a message shared on social media.
+                - time [ref=f2e372]: Nov. 6, 2026
+          - listitem [ref=f2e373]:
+            - link "'War's Archie Renaux and Phoebe Fox break down episode 6's jaw-dropping ending A Keanu Reeves quote leads to major drama in episode 6 of \"War.\" Nov. 6, 2026" [ref=f2e374] [cursor=pointer]:
+              - /url: https://me.mashable.com/tv-shows/78010/wars-archie-renaux-and-phoebe-fox-break-down-episode-6s-jaw-dropping-ending
+              - generic [ref=f2e375]:
+                - generic [ref=f2e376]: "'War's Archie Renaux and Phoebe Fox break down episode 6's jaw-dropping ending"
+                - generic [ref=f2e377]: A Keanu Reeves quote leads to major drama in episode 6 of "War."
+                - time [ref=f2e378]: Nov. 6, 2026
+          - listitem [ref=f2e379]:
+            - link "'2:22 A Ghost Story' is scarier than 'Paranormal Activity' (review) Frightening theater thrives in New York City, but you better go downtown for the best. Nov. 6, 2026" [ref=f2e380] [cursor=pointer]:
+              - /url: https://me.mashable.com/entertainment/78009/222-a-ghost-story-is-scarier-than-paranormal-activity-review
+              - generic [ref=f2e381]:
+                - generic [ref=f2e382]: "'2:22 A Ghost Story' is scarier than 'Paranormal Activity' (review)"
+                - generic [ref=f2e383]: Frightening theater thrives in New York City, but you better go downtown for the best.
+                - time [ref=f2e384]: Nov. 6, 2026
+          - listitem [ref=f2e385]:
+            - link "Blood banks and grocery stores across Europe hit by cyberattacks Possible cyberattacks on U.S. military bases are currently under investigation as well. Nov. 6, 2026" [ref=f2e386] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78011/blood-banks-and-grocery-stores-across-europe-hit-by-cyberattacks
+              - generic [ref=f2e387]:
+                - generic [ref=f2e388]: Blood banks and grocery stores across Europe hit by cyberattacks
+                - generic [ref=f2e389]: Possible cyberattacks on U.S. military bases are currently under investigation as well.
+                - time [ref=f2e390]: Nov. 6, 2026
+          - listitem [ref=f2e392]:
+            - link "Google, Meta, TikTok sue over social media law The three companies sued to stop a California youth online safety law from going into effect. Nov. 6, 2026" [ref=f2e393] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech-industry/78012/google-meta-tiktok-sue-over-social-media-law
+              - generic [ref=f2e394]:
+                - generic [ref=f2e395]: Google, Meta, TikTok sue over social media law
+                - generic [ref=f2e396]: The three companies sued to stop a California youth online safety law from going into effect.
+                - time [ref=f2e397]: Nov. 6, 2026
+          - listitem [ref=f2e398]:
+            - link "Meta's AI agent Muse adds voice support, expressive avatars It talks! Nov. 6, 2026" [ref=f2e399] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78013/metas-ai-agent-muse-adds-voice-support-expressive-avatars
+              - generic [ref=f2e400]:
+                - generic [ref=f2e401]: Meta's AI agent Muse adds voice support, expressive avatars
+                - generic [ref=f2e402]: It talks!
+                - time [ref=f2e403]: Nov. 6, 2026
+          - listitem [ref=f2e404]:
+            - link "TikTok launches standalone TikTok Shop app (in four markets) TikTok's latest spinoff brings product videos, livestream shopping, and exclusive deals into a dedicated app. Nov. 6, 2026" [ref=f2e405] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78014/tiktok-launches-standalone-tiktok-shop-app-in-four-markets
+              - generic [ref=f2e406]:
+                - generic [ref=f2e407]: TikTok launches standalone TikTok Shop app (in four markets)
+                - generic [ref=f2e408]: TikTok's latest spinoff brings product videos, livestream shopping, and exclusive deals into a dedicated app.
+                - time [ref=f2e409]: Nov. 6, 2026
+          - listitem [ref=f2e410]:
+            - link "Why tech stocks are down today, including Nvidia, SpaceX, AMD, more Wall Street investors are grappling with D.C.'s new power structure and how it will affect Silicon Valley. Nov. 5, 2026" [ref=f2e411] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech-industry/78015/why-tech-stocks-are-down-today-including-nvidia-spacex-amd-more
+              - generic [ref=f2e412]:
+                - generic [ref=f2e413]: Why tech stocks are down today, including Nvidia, SpaceX, AMD, more
+                - generic [ref=f2e414]: Wall Street investors are grappling with D.C.'s new power structure and how it will affect Silicon Valley.
+                - time [ref=f2e415]: Nov. 5, 2026
+          - listitem [ref=f2e416]:
+            - link "A teen used her school Chromebook and Google AI Mode to plan her suicide, lawsuit alleges Google's classroom AI features face intense scrutiny. Nov. 5, 2026" [ref=f2e417] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/78016/a-teen-used-her-school-chromebook-and-google-ai-mode-to-plan-her-suicide-lawsuit-alleges
+              - generic [ref=f2e418]:
+                - generic [ref=f2e419]: A teen used her school Chromebook and Google AI Mode to plan her suicide, lawsuit alleges
+                - generic [ref=f2e420]: Google's classroom AI features face intense scrutiny.
+                - time [ref=f2e421]: Nov. 5, 2026
+          - listitem [ref=f2e422]:
+            - link "Iowa elected a Democrat who'd dropped out of the U.S. midterms, and the internet has jokes Eric Armstrong withdrew from campaigning in September, but his name stayed on the ballot — and Iowa voters elected him anyway. Nov. 5, 2026" [ref=f2e423] [cursor=pointer]:
+              - /url: https://me.mashable.com/digital-culture/78017/iowa-elected-a-democrat-whod-dropped-out-of-the-us-midterms-and-the-internet-has-jokes
+              - generic [ref=f2e424]:
+                - generic [ref=f2e425]: Iowa elected a Democrat who'd dropped out of the U.S. midterms, and the internet has jokes
+                - generic [ref=f2e426]: Eric Armstrong withdrew from campaigning in September, but his name stayed on the ballot — and Iowa voters elected him anyway.
+                - time [ref=f2e427]: Nov. 5, 2026
+          - listitem [ref=f2e428]:
+            - 'link "GTA 6 release date: Is there early access? The soonest anyone can play. What''s the earliest you can play GTA 6? Here''s what you need to know. Nov. 5, 2026" [ref=f2e429] [cursor=pointer]':
+              - /url: https://me.mashable.com/games/78001/gta-6-release-date-is-there-early-access-the-soonest-anyone-can-play
+              - generic [ref=f2e430]:
+                - generic [ref=f2e431]: "GTA 6 release date: Is there early access? The soonest anyone can play."
+                - generic [ref=f2e432]: What's the earliest you can play GTA 6? Here's what you need to know.
+                - time [ref=f2e433]: Nov. 5, 2026
+          - listitem [ref=f2e434]:
+            - 'link "Motorola Signature 27 unveiled: Motorola has a new flagship phone, and it''s a doozy It launches later this month starting at $1,599, and crams in a lot of premium features to try to justify that price. Nov. 5, 2026" [ref=f2e435] [cursor=pointer]':
+              - /url: https://me.mashable.com/mobile/78002/motorola-signature-27-unveiled-motorola-has-a-new-flagship-phone-and-its-a-doozy
+              - generic [ref=f2e436]:
+                - generic [ref=f2e437]: "Motorola Signature 27 unveiled: Motorola has a new flagship phone, and it's a doozy"
+                - generic [ref=f2e438]: It launches later this month starting at $1,599, and crams in a lot of premium features to try to justify that price.
+                - time [ref=f2e439]: Nov. 5, 2026
+          - listitem [ref=f2e441]:
+            - link "Amazon ditches GrubHub for Uber Eats, effective immediately See the new Uber Eats perks for Amazon Prime members. Nov. 5, 2026" [ref=f2e442] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77993/amazon-ditches-grubhub-for-uber-eats-effective-immediately
+              - generic [ref=f2e443]:
+                - generic [ref=f2e444]: Amazon ditches GrubHub for Uber Eats, effective immediately
+                - generic [ref=f2e445]: See the new Uber Eats perks for Amazon Prime members.
+                - time [ref=f2e446]: Nov. 5, 2026
+          - listitem [ref=f2e447]:
+            - link "Kai Cenat wants to take his time with 'GTA 6' \"I ain't coming off stream until I feel like it’s the right time.\" Nov. 5, 2026" [ref=f2e448] [cursor=pointer]:
+              - /url: https://me.mashable.com/digital-culture/77994/kai-cenat-wants-to-take-his-time-with-gta-6
+              - generic [ref=f2e449]:
+                - generic [ref=f2e450]: Kai Cenat wants to take his time with 'GTA 6'
+                - generic [ref=f2e451]: "\"I ain't coming off stream until I feel like it’s the right time.\""
+                - time [ref=f2e452]: Nov. 5, 2026
+          - listitem [ref=f2e453]:
+            - link "Tumblr is having a fandom renaissance amid the AO3 outage As the fanfiction archive remains offline, Tumblr reports a jump in new sign-ups, with even bigger gains among younger users Nov. 5, 2026" [ref=f2e454] [cursor=pointer]:
+              - /url: https://me.mashable.com/digital-culture/77995/tumblr-is-having-a-fandom-renaissance-amid-the-ao3-outage
+              - generic [ref=f2e455]:
+                - generic [ref=f2e456]: Tumblr is having a fandom renaissance amid the AO3 outage
+                - generic [ref=f2e457]: As the fanfiction archive remains offline, Tumblr reports a jump in new sign-ups, with even bigger gains among younger users
+                - time [ref=f2e458]: Nov. 5, 2026
+          - listitem [ref=f2e459]:
+            - 'link "Diwali 2026 wishes: Heartfelt greetings, messages, quotes, Instagram captions and WhatsApp status to share Let your words shine as brightly as your diyas! Celebrate the Festival of Lights with beautiful blessings, emotional messages, festive captions and thoughtful greetings for everyone you love. Nov. 5, 2026" [ref=f2e460] [cursor=pointer]':
+              - /url: https://me.mashable.com/culture/77991/diwali-2026-wishes-heartfelt-greetings-messages-quotes-instagram-captions-and-whatsapp-status-to-sha
+              - generic [ref=f2e461]:
+                - generic [ref=f2e462]: "Diwali 2026 wishes: Heartfelt greetings, messages, quotes, Instagram captions and WhatsApp status to share"
+                - generic [ref=f2e463]: Let your words shine as brightly as your diyas! Celebrate the Festival of Lights with beautiful blessings, emotional messages, festive captions and thoughtful greetings for everyone you love.
+                - time [ref=f2e464]: Nov. 5, 2026
+          - listitem [ref=f2e465]:
+            - link "Sony re-releases '80s Walkman headphones with a modern twist, and I got to try them Thankfully, they're much cheaper than the nearly $6,000 gold-plated Walkman. Nov. 5, 2026" [ref=f2e466] [cursor=pointer]:
+              - /url: https://me.mashable.com/headphones/77996/sony-re-releases-80s-walkman-headphones-with-a-modern-twist-and-i-got-to-try-them
+              - generic [ref=f2e467]:
+                - generic [ref=f2e468]: Sony re-releases '80s Walkman headphones with a modern twist, and I got to try them
+                - generic [ref=f2e469]: Thankfully, they're much cheaper than the nearly $6,000 gold-plated Walkman.
+                - time [ref=f2e470]: Nov. 5, 2026
+          - listitem [ref=f2e471]:
+            - 'link "Diwali 2026 Abu Dhabi dates: Lakshmi Pujan, Bhai Dooj auspicious puja timings and full schedule The Festival of Lights is here! From sacred rituals to sibling celebrations, here''s your complete guide to the festivities in the UAE capital. Nov. 5, 2026" [ref=f2e472] [cursor=pointer]':
+              - /url: https://me.mashable.com/culture/77990/diwali-2026-abu-dhabi-dates-lakshmi-pujan-bhai-dooj-auspicious-puja-timings-and-full-schedule
+              - generic [ref=f2e473]:
+                - generic [ref=f2e474]: "Diwali 2026 Abu Dhabi dates: Lakshmi Pujan, Bhai Dooj auspicious puja timings and full schedule"
+                - generic [ref=f2e475]: The Festival of Lights is here! From sacred rituals to sibling celebrations, here's your complete guide to the festivities in the UAE capital.
+                - time [ref=f2e476]: Nov. 5, 2026
+          - listitem [ref=f2e477]:
+            - link "AI agents are banned on Tinder and Hinge, CEO says If bots message for daters, there's a low chance they'll actually connect, Match Group figures. Nov. 5, 2026" [ref=f2e478] [cursor=pointer]:
+              - /url: https://me.mashable.com/sex-dating-relationships/77997/ai-agents-are-banned-on-tinder-and-hinge-ceo-says
+              - generic [ref=f2e479]:
+                - generic [ref=f2e480]: AI agents are banned on Tinder and Hinge, CEO says
+                - generic [ref=f2e481]: If bots message for daters, there's a low chance they'll actually connect, Match Group figures.
+                - time [ref=f2e482]: Nov. 5, 2026
+          - listitem [ref=f2e483]:
+            - 'link "Diwali 2026 dates in Dubai: Check Lakshmi Pujan, Dhanteras, Choti Diwali, Bhai Dooj puja timings and full schedule The Festival of Lights is here! From auspicious worship hours to six days of celebrations, here''s everything Dubai residents need to know. Nov. 5, 2026" [ref=f2e484] [cursor=pointer]':
+              - /url: https://me.mashable.com/culture/77988/diwali-2026-dates-in-dubai-check-lakshmi-pujan-dhanteras-choti-diwali-bhai-dooj-puja-timings-and-ful
+              - generic [ref=f2e485]:
+                - generic [ref=f2e486]: "Diwali 2026 dates in Dubai: Check Lakshmi Pujan, Dhanteras, Choti Diwali, Bhai Dooj puja timings and full schedule"
+                - generic [ref=f2e487]: The Festival of Lights is here! From auspicious worship hours to six days of celebrations, here's everything Dubai residents need to know.
+                - time [ref=f2e488]: Nov. 5, 2026
+          - listitem [ref=f2e490]:
+            - 'link "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era Apple''s newest machine has the best laptop display in the world. Nov. 5, 2026" [ref=f2e491] [cursor=pointer]':
+              - /url: https://me.mashable.com/laptops/77981/touch-macbook-pro-oled-review-the-first-slam-dunk-of-the-ternus-era
+              - generic [ref=f2e492]:
+                - generic [ref=f2e493]: "Touch Macbook Pro OLED review: The first slam dunk of the Ternus era"
+                - generic [ref=f2e494]: Apple's newest machine has the best laptop display in the world.
+                - time [ref=f2e495]: Nov. 5, 2026
+          - listitem [ref=f2e496]:
+            - 'link "M6 MacBook Pro review: A quietly excellent laptop Anything you can do I can do better (except gaming). Nov. 5, 2026" [ref=f2e497] [cursor=pointer]':
+              - /url: https://me.mashable.com/laptops/77980/m6-macbook-pro-review-a-quietly-excellent-laptop
+              - generic [ref=f2e498]:
+                - generic [ref=f2e499]: "M6 MacBook Pro review: A quietly excellent laptop"
+                - generic [ref=f2e500]: Anything you can do I can do better (except gaming).
+                - time [ref=f2e501]: Nov. 5, 2026
+          - listitem [ref=f2e502]:
+            - 'link "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone Apple’s introduction of the PROLED XDR touchscreen on the redesigned M5 Pro and M5 Max MacBook Pro shatters over a decade of personal computing dogma, but whether this touch-enabled workstation justifies its premium price depends entirely on your daily creative, development, and mobile workflow. Nov. 5, 2026" [ref=f2e503] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77979/touchscreen-mac-vs-traditional-laptop-why-apples-newest-pro-notebook-is-not-for-everyone
+              - generic [ref=f2e504]:
+                - generic [ref=f2e505]: "Touchscreen Mac vs traditional laptop: Why Apple’s newest Pro notebook is not for everyone"
+                - generic [ref=f2e506]: Apple’s introduction of the PROLED XDR touchscreen on the redesigned M5 Pro and M5 Max MacBook Pro shatters over a decade of personal computing dogma, but whether this touch-enabled workstation justifies its premium price depends entirely on your daily creative, development, and mobile workflow.
+                - time [ref=f2e507]: Nov. 5, 2026
+          - listitem [ref=f2e508]:
+            - 'link "Apple is cutting AI spending for employees: Monthly caps as low as $25 per worker In an aggressive corporate cost-containment initiative, Apple has begun restricting internal spending on third-party generative artificial intelligence tools for its workforce, instituting strict approval workflows and monthly expense caps as low as $25 per employee for non-engineering staff. Nov. 5, 2026" [ref=f2e509] [cursor=pointer]':
+              - /url: https://me.mashable.com/tech/77978/apple-is-cutting-ai-spending-for-employees-monthly-caps-as-low-as-25-per-worker
+              - generic [ref=f2e510]:
+                - generic [ref=f2e511]: "Apple is cutting AI spending for employees: Monthly caps as low as $25 per worker"
+                - generic [ref=f2e512]: In an aggressive corporate cost-containment initiative, Apple has begun restricting internal spending on third-party generative artificial intelligence tools for its workforce, instituting strict approval workflows and monthly expense caps as low as $25 per employee for non-engineering staff.
+                - time [ref=f2e513]: Nov. 5, 2026
+          - listitem [ref=f2e514]:
+            - link "Fitness influencer Liam Fitzgerald's cause of death revealed Fitness influencer and OnlyFans star Liam Fitzgerald died in a motorcycle accident on October 30, 2026, his girlfriend, Jamie Lyn Rinaldi, announced on social media. He was 29. Nov. 5, 2026" [ref=f2e515] [cursor=pointer]:
+              - /url: https://me.mashable.com/culture/77977/fitness-influencer-liam-fitzgeralds-cause-of-death-revealed
+              - generic [ref=f2e516]:
+                - generic [ref=f2e517]: Fitness influencer Liam Fitzgerald's cause of death revealed
+                - generic [ref=f2e518]: Fitness influencer and OnlyFans star Liam Fitzgerald died in a motorcycle accident on October 30, 2026, his girlfriend, Jamie Lyn Rinaldi, announced on social media. He was 29.
+                - time [ref=f2e519]: Nov. 5, 2026
+          - listitem [ref=f2e520]:
+            - link "Motorola revives ‘moto one’ branding with Snapdragon 8 Gen 5 processor In an unexpected portfolio revival, regulatory component listings and a fresh Geekbench benchmark entry have revealed a new high-end Motorola smartphone bearing the historic \"moto one\" moniker, equipped with Qualcomm’s flagship Snapdragon 8 Gen 5 chipset and 15W Qi wireless charging. Nov. 5, 2026" [ref=f2e521] [cursor=pointer]:
+              - /url: https://me.mashable.com/tech/77974/motorola-revives-moto-one-branding-with-snapdragon-8-gen-5-processor
+              - generic [ref=f2e522]:
+                - generic [ref=f2e523]: Motorola revives ‘moto one’ branding with Snapdragon 8 Gen 5 processor
+                - generic [ref=f2e524]: In an unexpected portfolio revival, regulatory component listings and a fresh Geekbench benchmark entry have revealed a new high-end Motorola smartphone bearing the historic "moto one" moniker, equipped with Qualcomm’s flagship Snapdragon 8 Gen 5 chipset and 15W Qi wireless charging.
+                - time [ref=f2e525]: Nov. 5, 2026
+          - listitem [ref=f2e526]:
+            - link "Donald Trump rants about ‘ridiculous’ sunset after crushing US midterm elections defeat With Democrats celebrating major electoral gains, the US president has found another battle to fight, which is America's twice-yearly clock changes. Nov. 5, 2026" [ref=f2e527] [cursor=pointer]:
+              - /url: https://me.mashable.com/culture/77975/donald-trump-rants-about-ridiculous-sunset-after-crushing-us-midterm-elections-defeat
+              - generic [ref=f2e528]:
+                - generic [ref=f2e529]: Donald Trump rants about ‘ridiculous’ sunset after crushing US midterm elections defeat
+                - generic [ref=f2e530]: With Democrats celebrating major electoral gains, the US president has found another battle to fight, which is America's twice-yearly clock changes.
+                - time [ref=f2e531]: Nov. 5, 2026
+        - separator [ref=f2e532]
+        - button "Show more" [ref=f2e534] [cursor=pointer]
+  - contentinfo [ref=f2e539]:
+    - list [ref=f2e545]:
+      - listitem [ref=f2e546]:
+        - link "Video" [ref=f2e547] [cursor=pointer]:
+          - /url: /video/
+      - listitem [ref=f2e548]:
+        - link "Entertainment" [ref=f2e549] [cursor=pointer]:
+          - /url: /entertainment/
+      - listitem [ref=f2e550]:
+        - link "Culture" [ref=f2e551] [cursor=pointer]:
+          - /url: /culture/
+      - listitem [ref=f2e552]:
+        - link "Tech" [ref=f2e553] [cursor=pointer]:
+          - /url: /tech/
+      - listitem [ref=f2e554]:
+        - link "Science" [ref=f2e555] [cursor=pointer]:
+          - /url: /science/
+      - listitem [ref=f2e556]:
+        - link "Social Good" [ref=f2e557] [cursor=pointer]:
+          - /url: /social-good/
+      - listitem [ref=f2e558]:
+        - link "Mobility" [ref=f2e559] [cursor=pointer]:
+          - /url: /mobility/
+      - listitem [ref=f2e560]:
+        - link "Sports" [ref=f2e561] [cursor=pointer]:
+          - /url: sports
+      - listitem [ref=f2e562]:
+        - link "Women of Progress" [ref=f2e563] [cursor=pointer]:
+          - /url: https://me.mashable.com/women-of-progress
+    - list [ref=f2e564]:
+      - listitem [ref=f2e565]:
+        - link "Contact" [ref=f2e566] [cursor=pointer]:
+          - /url: "mailto:mashable@forkmedia.ae "
+      - listitem [ref=f2e567]:
+        - link "Advertise" [ref=f2e568] [cursor=pointer]:
+          - /url: mailto:advertise@forkmedia.ae
+      - listitem [ref=f2e569]:
+        - link "User Agreement" [ref=f2e570] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1107/user-agreement
+      - listitem [ref=f2e571]:
+        - link "Privacy Policy" [ref=f2e572] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1106/privacy-policy
+      - listitem [ref=f2e573]:
+        - link "Cookie Policy" [ref=f2e574] [cursor=pointer]:
+          - /url: https://me.mashable.com/mashableme/1108/cookie-policy
+    - list [ref=f2e575]:
+      - listitem [ref=f2e576]:
+        - link [ref=f2e577] [cursor=pointer]:
+          - /url: https://www.facebook.com/mashableme
+      - listitem [ref=f2e580]:
+        - link [ref=f2e581] [cursor=pointer]:
+          - /url: https://x.com/Mashable_ME
+    - generic [ref=f2e584]:
+      - combobox [ref=f2e587]:
+        - option "Change Region" [disabled] [selected]
+        - option "Mashable"
+        - option "Mashable Australia"
+        - option "India"
+        - option "Italy"
+        - option "Middle East"
+        - option "Benelux"
+        - option "Turkey"
+        - option "Southeast Asia"
+        - option "Mashable UK"
+        - option "World.Mashable.com"
+      - link [ref=f2e588] [cursor=pointer]:
+        - /url: https://world.ziffdavis.com
+      - text: ©2005-2026 Mashable ME is operated under licence by Fork Media Group Pvt. Ltd.
